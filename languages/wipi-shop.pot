@@ -1,0 +1,3114 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: WIPI Shop Core\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "سفارش"
+msgstr ""
+
+msgid "مشتری"
+msgstr ""
+
+msgid "نوع"
+msgstr ""
+
+msgid "وضعیت"
+msgstr ""
+
+msgid "مبلغ"
+msgstr ""
+
+msgid "تاریخ"
+msgstr ""
+
+msgid "سفارشی وجود ندارد."
+msgstr ""
+
+msgid "شارژ کیف پول"
+msgstr ""
+
+msgid "فیزیکی"
+msgstr ""
+
+msgid "مجازی"
+msgstr ""
+
+msgid "سفارش‌ها"
+msgstr ""
+
+msgid "همه"
+msgstr ""
+
+msgid "شمارهٔ سفارش"
+msgstr ""
+
+msgid "جستجو"
+msgstr ""
+
+msgid "سفارش پیدا نشد."
+msgstr ""
+
+msgid "بازگشت به فهرست"
+msgstr ""
+
+msgid "سفارش %s"
+msgstr ""
+
+msgid "محصول"
+msgstr ""
+
+msgid "تعداد"
+msgstr ""
+
+msgid "قیمت"
+msgstr ""
+
+msgid "جمع کالاها"
+msgstr ""
+
+msgid "تخفیف"
+msgstr ""
+
+msgid "هزینهٔ ارسال"
+msgstr ""
+
+msgid "مبلغ کل"
+msgstr ""
+
+msgid "روش پرداخت"
+msgstr ""
+
+msgid "کد پیگیری"
+msgstr ""
+
+msgid "اطلاعات مشتری"
+msgstr ""
+
+msgid "مدیریت سفارش"
+msgstr ""
+
+msgid "کد رهگیری مرسوله"
+msgstr ""
+
+msgid "پیام برای مشتری (اختیاری)"
+msgstr ""
+
+msgid "یادداشت داخلی"
+msgstr ""
+
+msgid "بروزرسانی سفارش"
+msgstr ""
+
+msgid "مبلغ سفارش به کیف پول مشتری برگردانده شود؟"
+msgstr ""
+
+msgid "بازگشت وجه به کیف پول"
+msgstr ""
+
+msgid "سفارش بروزرسانی شد."
+msgstr ""
+
+msgid "این سفارش قابل بازگشت وجه نیست."
+msgstr ""
+
+msgid "بازگشت وجه سفارش %s"
+msgstr ""
+
+msgid "مبلغ سفارش به کیف پول شما برگشت داده شد."
+msgstr ""
+
+msgid "مبلغ به کیف پول مشتری برگشت."
+msgstr ""
+
+msgid "تنظیمات"
+msgstr ""
+
+msgid "فروشگاه"
+msgstr ""
+
+msgid "داشبورد"
+msgstr ""
+
+msgid "کدهای تخفیف"
+msgstr ""
+
+msgid "کیف پول"
+msgstr ""
+
+msgid "تیکت‌ها"
+msgstr ""
+
+msgid "دسترسی ندارید."
+msgstr ""
+
+msgid "داشبورد فروشگاه"
+msgstr ""
+
+msgid "فروش امروز"
+msgstr ""
+
+msgid "کل فروش"
+msgstr ""
+
+msgid "سفارش‌های نیازمند اقدام"
+msgstr ""
+
+msgid "تیکت‌های باز"
+msgstr ""
+
+msgid "اعتبار کیف پول مشتری‌ها"
+msgstr ""
+
+msgid "محصولات منتشرشده"
+msgstr ""
+
+msgid "آخرین سفارش‌ها"
+msgstr ""
+
+msgid "دست‌کم یک محصول منتشر کنید"
+msgstr ""
+
+msgid "یک روش پرداخت فعال کنید"
+msgstr ""
+
+msgid "رنگ و لوگوی فروشگاه را تنظیم کنید"
+msgstr ""
+
+msgid "راه‌اندازی"
+msgstr ""
+
+msgid "تنظیمات فروشگاه"
+msgstr ""
+
+msgid "انتخاب تصویر"
+msgstr ""
+
+msgid "ذخیرهٔ تنظیمات"
+msgstr ""
+
+msgid "متن"
+msgstr ""
+
+msgid "متن بلند"
+msgstr ""
+
+msgid "ایمیل"
+msgstr ""
+
+msgid "تلفن"
+msgstr ""
+
+msgid "عدد"
+msgstr ""
+
+msgid "لیست انتخابی"
+msgstr ""
+
+msgid "چک‌باکس"
+msgstr ""
+
+msgid "همیشه"
+msgstr ""
+
+msgid "فقط کالای فیزیکی"
+msgstr ""
+
+msgid "فقط کالای مجازی"
+msgstr ""
+
+msgid "گزینه‌ها؛ هر خط یکی"
+msgstr ""
+
+msgid "نیم‌عرض"
+msgstr ""
+
+msgid "تمام‌عرض"
+msgstr ""
+
+msgid "حذف"
+msgstr ""
+
+msgid "فیلدهای صفحهٔ تسویه‌حساب"
+msgstr ""
+
+msgid ""
+"فیلدهای «فقط کالای فیزیکی» برای سبدهای مجازی خودکار حذف می‌شوند. ترتیب با "
+"عدد ستون اول تعیین می‌شود."
+msgstr ""
+
+msgid "ترتیب"
+msgstr ""
+
+msgid "عنوان"
+msgstr ""
+
+msgid "نمایش"
+msgstr ""
+
+msgid "عرض"
+msgstr ""
+
+msgid "فعال"
+msgstr ""
+
+msgid "الزامی"
+msgstr ""
+
+msgid "افزودن فیلد"
+msgstr ""
+
+msgid "تنظیمات ذخیره شد."
+msgstr ""
+
+msgid "کد تازه"
+msgstr ""
+
+msgid "کد"
+msgstr ""
+
+msgid "درصدی"
+msgstr ""
+
+msgid "مبلغ ثابت"
+msgstr ""
+
+msgid "مقدار"
+msgstr ""
+
+msgid "حداقل سبد"
+msgstr ""
+
+msgid "سقف استفاده (۰ = نامحدود)"
+msgstr ""
+
+msgid "تاریخ انقضا (میلادی)"
+msgstr ""
+
+msgid "افزودن"
+msgstr ""
+
+msgid "استفاده"
+msgstr ""
+
+msgid "انقضا"
+msgstr ""
+
+msgid "هنوز کدی نساخته‌اید."
+msgstr ""
+
+msgid "غیرفعال"
+msgstr ""
+
+msgid "تغییر وضعیت"
+msgstr ""
+
+msgid "کد و مقدار تخفیف را درست وارد کنید."
+msgstr ""
+
+msgid "کد تخفیف ساخته شد."
+msgstr ""
+
+msgid "این کد از قبل وجود دارد."
+msgstr ""
+
+msgid "انجام شد."
+msgstr ""
+
+msgid "کیف پول مشتری‌ها"
+msgstr ""
+
+msgid "موجودی"
+msgstr ""
+
+msgid "عملیات"
+msgstr ""
+
+msgid "توضیح"
+msgstr ""
+
+msgid "ثبت"
+msgstr ""
+
+msgid "تراکنش‌ها"
+msgstr ""
+
+msgid "کاربر"
+msgstr ""
+
+msgid "شرح"
+msgstr ""
+
+msgid "مانده"
+msgstr ""
+
+msgid "پشتیبانی"
+msgstr ""
+
+msgid "موضوع"
+msgstr ""
+
+msgid "دپارتمان"
+msgstr ""
+
+msgid "اولویت"
+msgstr ""
+
+msgid "بروزرسانی"
+msgstr ""
+
+msgid "به سبد خرید اضافه شد"
+msgstr ""
+
+msgid "خطایی رخ داد؛ دوباره تلاش کنید."
+msgstr ""
+
+msgid "برای ادامه وارد حساب خود شوید."
+msgstr ""
+
+msgid "لطفاً صبر کنید…"
+msgstr ""
+
+msgid "سبد خرید شما خالی است."
+msgstr ""
+
+msgid "کد تخفیف اعمال شد."
+msgstr ""
+
+msgid "انتخاب فایل"
+msgstr ""
+
+msgid "مطمئن هستید؟"
+msgstr ""
+
+msgid "ویژگی"
+msgstr ""
+
+msgid "سبد خرید"
+msgstr ""
+
+msgid "تسویه‌حساب"
+msgstr ""
+
+msgid "حساب من"
+msgstr ""
+
+msgid "ورود و ثبت‌نام"
+msgstr ""
+
+msgid "تومان"
+msgstr ""
+
+msgid "کارت به کارت"
+msgstr ""
+
+msgid "پرداخت در محل"
+msgstr ""
+
+msgid "پرداخت آنلاین"
+msgstr ""
+
+msgid "به فروشگاه خوش آمدید"
+msgstr ""
+
+msgid "وارد شوید یا حساب تازه بسازید."
+msgstr ""
+
+msgid "خرید سریع، پیگیری ساده و پشتیبانی همیشه کنار شما."
+msgstr ""
+
+msgid "پشتیبانی فنی"
+msgstr ""
+
+msgid "مالی"
+msgstr ""
+
+msgid "فروش"
+msgstr ""
+
+msgid "نشست شما منقضی شده است؛ صفحه را دوباره بارگذاری کنید."
+msgstr ""
+
+msgid "نشست شما منقضی شده است؛ دوباره تلاش کنید."
+msgstr ""
+
+msgid "پرداخت انجام نشد."
+msgstr ""
+
+msgid "تعداد درخواست‌ها زیاد است؛ کمی بعد دوباره تلاش کنید."
+msgstr ""
+
+msgid "سفارش لغو شد."
+msgstr ""
+
+msgid "ایمیل معتبر و تکراری‌نبودن آن را بررسی کنید."
+msgstr ""
+
+msgid "شمارهٔ موبایل معتبر نیست."
+msgstr ""
+
+msgid "اطلاعات ذخیره شد."
+msgstr ""
+
+msgid "ورود یا ثبت‌نام"
+msgstr ""
+
+msgid "دانلودها"
+msgstr ""
+
+msgid "اعلان‌ها"
+msgstr ""
+
+msgid "علاقه‌مندی‌ها"
+msgstr ""
+
+msgid "بازگشت به فروشگاه"
+msgstr ""
+
+msgid "خروج"
+msgstr ""
+
+msgid "حالت تیره/روشن"
+msgstr ""
+
+msgid ""
+"پرداخت ناموفق بود یا لغو شد. اگر مبلغی کسر شده، تا ۷۲ ساعت به حساب شما "
+"برمی‌گردد."
+msgstr ""
+
+msgid "موجودی کیف پول"
+msgstr ""
+
+msgid "اعلان‌های نخوانده"
+msgstr ""
+
+msgid "هنوز سفارشی ثبت نکرده‌اید."
+msgstr ""
+
+msgid "جزئیات"
+msgstr ""
+
+msgid "سفارش شما ثبت شد. سپاس از خرید شما!"
+msgstr ""
+
+msgid "اطلاعات پرداخت"
+msgstr ""
+
+msgid ""
+"پس از واریز، سفارش شما بررسی و تأیید می‌شود. برای تسریع می‌توانید تیکت "
+"بفرستید."
+msgstr ""
+
+msgid "کد رهگیری: %s"
+msgstr ""
+
+msgid "سقف دانلود تمام شده"
+msgstr ""
+
+msgid "دانلود"
+msgstr ""
+
+msgid "اطلاعات سفارش"
+msgstr ""
+
+msgid "بله"
+msgstr ""
+
+msgid "سفارش لغو شود؟"
+msgstr ""
+
+msgid "لغو سفارش"
+msgstr ""
+
+msgid "هنوز محصول مجازی نخریده‌اید."
+msgstr ""
+
+msgid "تاریخ خرید"
+msgstr ""
+
+msgid "مبلغ شارژ"
+msgstr ""
+
+msgid "هنوز تراکنشی ندارید."
+msgstr ""
+
+msgid "شما"
+msgstr ""
+
+msgid "متن پیام"
+msgstr ""
+
+msgid "تیکت تازه"
+msgstr ""
+
+msgid "هنوز تیکتی نفرستاده‌اید."
+msgstr ""
+
+msgid "اعلانی ندارید."
+msgstr ""
+
+msgid "فهرست علاقه‌مندی‌ها خالی است."
+msgstr ""
+
+msgid "نام"
+msgstr ""
+
+msgid "نام خانوادگی"
+msgstr ""
+
+msgid "شمارهٔ موبایل"
+msgstr ""
+
+msgid "رمز فعلی"
+msgstr ""
+
+msgid "رمز تازه (اختیاری)"
+msgstr ""
+
+msgid "ذخیره"
+msgstr ""
+
+msgid "افزودن به سبد"
+msgstr ""
+
+msgid "ناموجود"
+msgstr ""
+
+msgid "علاقه‌مندی"
+msgstr ""
+
+msgid "محصولی پیدا نشد."
+msgstr ""
+
+msgid "جستجوی محصول…"
+msgstr ""
+
+msgid "همهٔ دسته‌ها"
+msgstr ""
+
+msgid "همهٔ انواع"
+msgstr ""
+
+msgid "جدیدترین"
+msgstr ""
+
+msgid "ارزان‌ترین"
+msgstr ""
+
+msgid "گران‌ترین"
+msgstr ""
+
+msgid "بر اساس نام"
+msgstr ""
+
+msgid "اعمال"
+msgstr ""
+
+msgid "فقط %s عدد باقی مانده"
+msgstr ""
+
+msgid "خرید سریع"
+msgstr ""
+
+msgid "این محصول در حال حاضر موجود نیست."
+msgstr ""
+
+msgid "توضیحات"
+msgstr ""
+
+msgid "مشخصات"
+msgstr ""
+
+msgid "محصولات مرتبط"
+msgstr ""
+
+msgid "تخفیف (%s)"
+msgstr ""
+
+msgid "رایگان"
+msgstr ""
+
+msgid "مبلغ قابل پرداخت"
+msgstr ""
+
+msgid "خلاصهٔ سفارش"
+msgstr ""
+
+msgid "کد تخفیف"
+msgstr ""
+
+msgid "ادامه و تسویه‌حساب"
+msgstr ""
+
+msgid "بستن"
+msgstr ""
+
+msgid "ورود"
+msgstr ""
+
+msgid "ثبت‌نام"
+msgstr ""
+
+msgid "رمز عبور"
+msgstr ""
+
+msgid "نام و نام خانوادگی"
+msgstr ""
+
+msgid "اختیاری"
+msgstr ""
+
+msgid "حساب شما ساخته شد."
+msgstr ""
+
+msgid "این محصول در حال حاضر قابل خرید نیست."
+msgstr ""
+
+msgid "کد تخفیف را وارد کنید."
+msgstr ""
+
+msgid "کد تخفیف معتبر نیست."
+msgstr ""
+
+msgid "مهلت این کد تخفیف تمام شده است."
+msgstr ""
+
+msgid "سقف استفاده از این کد تخفیف پر شده است."
+msgstr ""
+
+msgid "حداقل مبلغ سبد برای این کد %s است."
+msgstr ""
+
+msgid "جمع"
+msgstr ""
+
+msgid "مشاهدهٔ سبد"
+msgstr ""
+
+msgid "برای ادامهٔ خرید وارد حساب خود شوید."
+msgstr ""
+
+msgid ""
+"سفارش شما مجازی است؛ نشانی و ارسال لازم نیست و فایل پس از پرداخت در پنل شما "
+"فعال می‌شود."
+msgstr ""
+
+msgid "هنوز روش پرداختی فعال نشده است."
+msgstr ""
+
+msgid "ثبت سفارش"
+msgstr ""
+
+msgid "پرداخت و ثبت سفارش"
+msgstr ""
+
+msgid "فیلد «%s» الزامی است."
+msgstr ""
+
+msgid "ایمیل واردشده معتبر نیست."
+msgstr ""
+
+msgid "شمارهٔ موبایل معتبر نیست (مثال: 09123456789)."
+msgstr ""
+
+msgid "مقدار فیلد «%s» معتبر نیست."
+msgstr ""
+
+msgid "یک روش پرداخت انتخاب کنید."
+msgstr ""
+
+msgid "موجودی کیف پول کافی نیست."
+msgstr ""
+
+msgid "ثبت سفارش انجام نشد؛ دوباره تلاش کنید."
+msgstr ""
+
+msgid "پیوند دانلود منقضی شده است؛ از پنل کاربری دوباره دانلود کنید."
+msgstr ""
+
+msgid "دسترسی به این فایل مجاز نیست."
+msgstr ""
+
+msgid "سقف دانلود این فایل تمام شده است؛ با پشتیبانی تماس بگیرید."
+msgstr ""
+
+msgid "فایل پیدا نشد؛ با پشتیبانی تماس بگیرید."
+msgstr ""
+
+msgid "برای این محصول فایلی ثبت نشده است."
+msgstr ""
+
+msgid "پرداخت سفارش %s"
+msgstr ""
+
+msgid "روش پرداخت نامعتبر است."
+msgstr ""
+
+msgid "اتصال به درگاه پرداخت انجام نشد؛ دوباره تلاش کنید."
+msgstr ""
+
+msgid "درخواست نامعتبر است."
+msgstr ""
+
+msgid "اطلاعات محصول"
+msgstr ""
+
+msgid "گالری تصاویر"
+msgstr ""
+
+msgid "نوع محصول"
+msgstr ""
+
+msgid "مجازی (دانلودی)"
+msgstr ""
+
+msgid "فروشگاه در حالت «فقط مجازی» است."
+msgstr ""
+
+msgid "فروشگاه در حالت «فقط فیزیکی» است."
+msgstr ""
+
+msgid "قیمت با تخفیف"
+msgstr ""
+
+msgid "کد محصول (SKU)"
+msgstr ""
+
+msgid "برچسب روی کارت"
+msgstr ""
+
+msgid "وزن (گرم)"
+msgstr ""
+
+msgid "مدیریت موجودی"
+msgstr ""
+
+msgid "تعداد موجودی"
+msgstr ""
+
+msgid "فروش تکی"
+msgstr ""
+
+msgid "فقط یک عدد در هر سفارش"
+msgstr ""
+
+msgid "فایل دانلودی"
+msgstr ""
+
+msgid "فایل ذخیره‌شده: %s"
+msgstr ""
+
+msgid "بارگذاری فایل (پوشهٔ محافظت‌شده)"
+msgstr ""
+
+msgid "یا نشانی فایل خارجی"
+msgstr ""
+
+msgid "سقف دانلود (۰ = پیش‌فرض)"
+msgstr ""
+
+msgid "ویژگی‌ها و مشخصات"
+msgstr ""
+
+msgid "افزودن ویژگی"
+msgstr ""
+
+msgid "افزودن تصویر"
+msgstr ""
+
+msgid "باز"
+msgstr ""
+
+msgid "بسته"
+msgstr ""
+
+msgid "کم"
+msgstr ""
+
+msgid "بالا"
+msgstr ""
+
+msgid "شارژ"
+msgstr ""
+
+msgid "پرداخت سفارش"
+msgstr ""
+
+msgid "بازگشت وجه"
+msgstr ""
+
+msgid "عمومی"
+msgstr ""
+
+msgid "نوع فروشگاه"
+msgstr ""
+
+msgid ""
+"«ترکیبی» یعنی هر محصول فیزیکی یا مجازی باشد و تسویه‌حساب خودکار فیلدهای "
+"غیرضروری را برمی‌دارد."
+msgstr ""
+
+msgid "ترکیبی"
+msgstr ""
+
+msgid "فقط فیزیکی"
+msgstr ""
+
+msgid "فقط مجازی (دانلودی)"
+msgstr ""
+
+msgid "واحد پول"
+msgstr ""
+
+msgid "جای واحد پول"
+msgstr ""
+
+msgid "بعد از عدد"
+msgstr ""
+
+msgid "قبل از عدد"
+msgstr ""
+
+msgid "جداکنندهٔ هزارگان"
+msgstr ""
+
+msgid "تعداد رقم اعشار"
+msgstr ""
+
+msgid "نمایش ارقام فارسی"
+msgstr ""
+
+msgid "تقویم"
+msgstr ""
+
+msgid "شمسی"
+msgstr ""
+
+msgid "میلادی"
+msgstr ""
+
+msgid "تعداد محصول در هر صفحه"
+msgstr ""
+
+msgid "تعداد ستون فروشگاه"
+msgstr ""
+
+msgid "دکمهٔ شناور سبد خرید"
+msgstr ""
+
+msgid "تکمیل خودکار سفارش مجازی پس از پرداخت"
+msgstr ""
+
+msgid "سقف پیش‌فرض دانلود"
+msgstr ""
+
+msgid "۰ یعنی نامحدود. محصول می‌تواند سقف جدا داشته باشد."
+msgstr ""
+
+msgid "حداقل مبلغ شارژ کیف پول"
+msgstr ""
+
+msgid "حداکثر مبلغ شارژ کیف پول"
+msgstr ""
+
+msgid "۰ یعنی بدون سقف."
+msgstr ""
+
+msgid "ظاهر و رنگ"
+msgstr ""
+
+msgid "نام فروشگاه"
+msgstr ""
+
+msgid "لوگو"
+msgstr ""
+
+msgid "رنگ اصلی"
+msgstr ""
+
+msgid "رنگ اصلی تیره"
+msgstr ""
+
+msgid "رنگ اصلی روشن"
+msgstr ""
+
+msgid "پس‌زمینه"
+msgstr ""
+
+msgid "سطح کارت‌ها"
+msgstr ""
+
+msgid "رنگ متن"
+msgstr ""
+
+msgid "متن کم‌رنگ"
+msgstr ""
+
+msgid "خط جداکننده"
+msgstr ""
+
+msgid "رنگ موفقیت"
+msgstr ""
+
+msgid "رنگ هشدار"
+msgstr ""
+
+msgid "رنگ خطا"
+msgstr ""
+
+msgid "حالت نمایش"
+msgstr ""
+
+msgid "روشن"
+msgstr ""
+
+msgid "تیره"
+msgstr ""
+
+msgid "خودکار (مطابق دستگاه)"
+msgstr ""
+
+msgid "متن پایین صفحه"
+msgstr ""
+
+msgid "خالی = «© سال + نام فروشگاه». کاربر می‌تواند آن را حذف یا ویرایش کند."
+msgstr ""
+
+msgid "تسویه‌حساب و ارسال"
+msgstr ""
+
+msgid "هزینهٔ ارسال ثابت"
+msgstr ""
+
+msgid "فقط برای سبدهای دارای کالای فیزیکی."
+msgstr ""
+
+msgid "ارسال رایگان از مبلغ"
+msgstr ""
+
+msgid "۰ یعنی غیرفعال."
+msgstr ""
+
+msgid "پرداخت"
+msgstr ""
+
+msgid "پرداخت با کیف پول"
+msgstr ""
+
+msgid "درگاه آنلاین (زرین‌پال)"
+msgstr ""
+
+msgid "عنوان درگاه آنلاین"
+msgstr ""
+
+msgid "مرچنت‌کد زرین‌پال"
+msgstr ""
+
+msgid "واحد پول فروشگاه برای درگاه"
+msgstr ""
+
+msgid "اگر قیمت‌ها را به ریال وارد می‌کنید «ریال» را انتخاب کنید."
+msgstr ""
+
+msgid "ریال"
+msgstr ""
+
+msgid "حالت آزمایشی (Sandbox)"
+msgstr ""
+
+msgid "عنوان کارت به کارت"
+msgstr ""
+
+msgid "اطلاعات کارت"
+msgstr ""
+
+msgid ""
+"شمارهٔ کارت و نام صاحب حساب؛ بعد از ثبت سفارش به مشتری نشان داده می‌شود."
+msgstr ""
+
+msgid "پرداخت در محل (فقط کالای فیزیکی)"
+msgstr ""
+
+msgid "عنوان پرداخت در محل"
+msgstr ""
+
+msgid "اعلان و ایمیل"
+msgstr ""
+
+msgid "ارسال ایمیل به مشتری"
+msgstr ""
+
+msgid "ارسال ایمیل به مدیر"
+msgstr ""
+
+msgid "ایمیل مدیر"
+msgstr ""
+
+msgid "خالی = ایمیل مدیریت وردپرس."
+msgstr ""
+
+msgid "نام فرستنده"
+msgstr ""
+
+msgid "عنوان صفحهٔ ورود"
+msgstr ""
+
+msgid "زیرعنوان صفحهٔ ورود"
+msgstr ""
+
+msgid "متن کنار فرم"
+msgstr ""
+
+msgid "اجازهٔ ثبت‌نام"
+msgstr ""
+
+msgid "شمارهٔ موبایل اجباری باشد"
+msgstr ""
+
+msgid "جایگزینی صفحهٔ ورود وردپرس برای مشتری‌ها"
+msgstr ""
+
+msgid "دپارتمان‌های تیکت"
+msgstr ""
+
+msgid "هر خط یک دپارتمان."
+msgstr ""
+
+msgid "حذف تمام داده‌ها هنگام حذف افزونه"
+msgstr ""
+
+msgid "پیش‌فرض خاموش است."
+msgstr ""
+
+msgid "استان"
+msgstr ""
+
+msgid "شهر"
+msgstr ""
+
+msgid "نشانی کامل"
+msgstr ""
+
+msgid "کدپستی"
+msgstr ""
+
+msgid "توضیحات سفارش"
+msgstr ""
+
+msgid "در انتظار پرداخت"
+msgstr ""
+
+msgid "در انتظار تأیید"
+msgstr ""
+
+msgid "در حال پردازش"
+msgstr ""
+
+msgid "ارسال شده"
+msgstr ""
+
+msgid "تکمیل شده"
+msgstr ""
+
+msgid "لغو شده"
+msgstr ""
+
+msgid "ناموفق"
+msgstr ""
+
+msgid "محصولات"
+msgstr ""
+
+msgid "افزودن محصول"
+msgstr ""
+
+msgid "افزودن محصول تازه"
+msgstr ""
+
+msgid "ویرایش محصول"
+msgstr ""
+
+msgid "همهٔ محصولات"
+msgstr ""
+
+msgid "جستجوی محصول"
+msgstr ""
+
+msgid "دسته‌بندی محصولات"
+msgstr ""
+
+msgid "دسته‌بندی"
+msgstr ""
+
+msgid "افزودن دسته‌بندی"
+msgstr ""
+
+msgid "دسته‌بندی‌ها"
+msgstr ""
+
+msgid "مالیات"
+msgstr ""
+
+msgid "نظرات"
+msgstr ""
+
+msgid "راه‌انداز سریع را کامل کنید"
+msgstr ""
+
+msgid "مناطق ارسال"
+msgstr ""
+
+msgid ""
+"برای هر منطقه نام استان‌ها را با ویرگول یا خط جدید بنویسید. ستاره (*) یعنی "
+"«سایر مناطق». اگر استان مشتری در هیچ منطقه‌ای نبود، هزینهٔ ارسال ثابت بالا "
+"اعمال می‌شود."
+msgstr ""
+
+msgid "نام منطقه"
+msgstr ""
+
+msgid "استان‌ها"
+msgstr ""
+
+msgid "ارسال رایگان از"
+msgstr ""
+
+msgid "هزینه به‌ازای هر کیلوگرم"
+msgstr ""
+
+msgid "افزودن منطقه"
+msgstr ""
+
+msgid "ظاهر"
+msgstr ""
+
+msgid "ارسال و مالیات"
+msgstr ""
+
+msgid "چه چیزی می‌فروشید؟"
+msgstr ""
+
+msgid "هم کالای فیزیکی هم محصول دانلودی"
+msgstr ""
+
+msgid "کالا با ارسال به نشانی مشتری"
+msgstr ""
+
+msgid "فقط مجازی"
+msgstr ""
+
+msgid "فایل، آموزش و محصول دانلودی"
+msgstr ""
+
+msgid "نام و رنگ فروشگاه"
+msgstr ""
+
+msgid "روش‌های پرداخت"
+msgstr ""
+
+msgid "درگاه‌های دیگر را بعداً در تنظیمات ← پرداخت فعال کنید."
+msgstr ""
+
+msgid "فعال‌سازی مالیات"
+msgstr ""
+
+msgid "نرخ مالیات (درصد)"
+msgstr ""
+
+msgid "قبلی"
+msgstr ""
+
+msgid "بعدی"
+msgstr ""
+
+msgid "پایان و ذخیره"
+msgstr ""
+
+msgid "تنظیمات اولیه ذخیره شد."
+msgstr ""
+
+msgid "گزینه‌های محصول را انتخاب کنید."
+msgstr ""
+
+msgid "این ترکیب در دسترس نیست."
+msgstr ""
+
+msgid "کد برای شما پیامک شد."
+msgstr ""
+
+msgid "نام ویژگی"
+msgstr ""
+
+msgid "گزینه‌ها؛ با ویرگول یا خط جدید جدا کنید"
+msgstr ""
+
+msgid "کد ورود شما به {site}: {code}"
+msgstr ""
+
+msgid "{site}: وضعیت سفارش {order} شما «{status}» شد."
+msgstr ""
+
+msgid "قیمت‌ها شامل مالیات هستند"
+msgstr ""
+
+msgid "روشن باشد مالیات به مبلغ اضافه نمی‌شود و فقط جدا نمایش داده می‌شود."
+msgstr ""
+
+msgid "مالیات روی هزینهٔ ارسال هم اعمال شود"
+msgstr ""
+
+msgid "نظرات و پیامک"
+msgstr ""
+
+msgid "فعال‌سازی نظرات و امتیاز"
+msgstr ""
+
+msgid "نظرها پیش از انتشار تأیید شوند"
+msgstr ""
+
+msgid "فقط خریداران نظر بدهند"
+msgstr ""
+
+msgid "فعال‌سازی پیامک"
+msgstr ""
+
+msgid "سرویس پیامک"
+msgstr ""
+
+msgid "کاوه‌نگار"
+msgstr ""
+
+msgid "ملی‌پیامک"
+msgstr ""
+
+msgid "اس‌ام‌اس‌آی‌آر"
+msgstr ""
+
+msgid "کلید API"
+msgstr ""
+
+msgid "برای کاوه‌نگار و اس‌ام‌اس‌آی‌آر."
+msgstr ""
+
+msgid "نام کاربری پنل"
+msgstr ""
+
+msgid "برای ملی‌پیامک."
+msgstr ""
+
+msgid "رمز پنل"
+msgstr ""
+
+msgid "شمارهٔ خط ارسال"
+msgstr ""
+
+msgid "ورود با کد پیامکی"
+msgstr ""
+
+msgid "متن پیامک کد ورود"
+msgstr ""
+
+msgid "از {site} و {code} استفاده کنید."
+msgstr ""
+
+msgid "پیامک تغییر وضعیت سفارش"
+msgstr ""
+
+msgid "متن پیامک سفارش"
+msgstr ""
+
+msgid "از {site}، {order} و {status} استفاده کنید."
+msgstr ""
+
+msgid "درگاه زیبال"
+msgstr ""
+
+msgid "عنوان درگاه زیبال"
+msgstr ""
+
+msgid "مرچنت زیبال"
+msgstr ""
+
+msgid "برای تست مقدار zibal را بنویسید."
+msgstr ""
+
+msgid "درگاه آیدی‌پی"
+msgstr ""
+
+msgid "عنوان درگاه آیدی‌پی"
+msgstr ""
+
+msgid "کلید API آیدی‌پی"
+msgstr ""
+
+msgid "حالت آزمایشی آیدی‌پی"
+msgstr ""
+
+msgid "درگاه پی‌پینگ"
+msgstr ""
+
+msgid "عنوان درگاه پی‌پینگ"
+msgstr ""
+
+msgid "توکن پی‌پینگ"
+msgstr ""
+
+msgid "واحد پول فروشگاه برای درگاه‌ها"
+msgstr ""
+
+msgid "از"
+msgstr ""
+
+msgid "انتخاب گزینه‌ها"
+msgstr ""
+
+msgid "انتخاب کنید"
+msgstr ""
+
+msgid "مالیات (شامل در قیمت، %s٪)"
+msgstr ""
+
+msgid "مالیات (%s٪)"
+msgstr ""
+
+msgid "کد پیامکی"
+msgstr ""
+
+msgid "تعداد محصول"
+msgstr ""
+
+msgid "تعداد ستون"
+msgstr ""
+
+msgid "نوع قیمت‌گذاری"
+msgstr ""
+
+msgid "ساده"
+msgstr ""
+
+msgid "متغیر (رنگ، سایز و …)"
+msgstr ""
+
+msgid "معاف از مالیات"
+msgstr ""
+
+msgid "ویژگی‌های متغیر"
+msgstr ""
+
+msgid ""
+"مثال: ویژگی «رنگ» با گزینه‌های قرمز و آبی. سپس «ساخت ترکیب‌ها» را بزنید و "
+"برای هر ترکیب قیمت و موجودی بدهید. قیمت خالی یعنی قیمت اصلی محصول."
+msgstr ""
+
+msgid "افزودن ویژگی متغیر"
+msgstr ""
+
+msgid "ساخت ترکیب‌ها"
+msgstr ""
+
+msgid "ترکیب"
+msgstr ""
+
+msgid "امتیاز"
+msgstr ""
+
+msgid "عالی"
+msgstr ""
+
+msgid "متوسط"
+msgstr ""
+
+msgid "بد"
+msgstr ""
+
+msgid "تأییدشده"
+msgstr ""
+
+msgid "نظر"
+msgstr ""
+
+msgid "تأیید"
+msgstr ""
+
+msgid "نسخه %s"
+msgstr ""
+
+msgid "جستجو در تنظیمات…"
+msgstr ""
+
+msgid "تغییرات ذخیره‌نشده دارید."
+msgstr ""
+
+msgid "نام، لوگو و رنگ اصلی"
+msgstr ""
+
+msgid "روش‌های دریافت پول"
+msgstr ""
+
+msgid "هزینه‌ها و نرخ مالیات"
+msgstr ""
+
+msgid "راه‌اندازی سریع"
+msgstr ""
+
+msgid "بعداً انجام می‌دهم"
+msgstr ""
+
+msgid ""
+"این انتخاب تعیین می‌کند صفحهٔ تسویه‌حساب چه فیلدهایی نشان بدهد. بعداً هم "
+"می‌توانید آن را عوض کنید."
+msgstr ""
+
+msgid "مناطق ارسال بر اساس استان را بعداً در تنظیمات تعریف کنید."
+msgstr ""
+
+msgid "نمایش پنل کاربری"
+msgstr ""
+
+msgid ""
+"«تمام‌صفحه» قالب سایت را کنار می‌زند؛ «داخل برگه» پنل را درون محتوای برگه "
+"نشان می‌دهد."
+msgstr ""
+
+msgid "تمام‌صفحه"
+msgstr ""
+
+msgid "داخل برگه"
+msgstr ""
+
+msgid "متن ثانویه"
+msgstr ""
+
+msgid "متن بسیار کم‌رنگ"
+msgstr ""
+
+msgid "خط ورودی‌ها"
+msgstr ""
+
+msgid "فونت دلخواه"
+msgstr ""
+
+msgid ""
+"خالی = وزیرمتن (همراه افزونه). نام فونتی که در قالب بارگذاری شده را بنویسید."
+msgstr ""
+
+msgid "گردی گوشه کوچک (پیکسل)"
+msgstr ""
+
+msgid "گردی گوشه متوسط (پیکسل)"
+msgstr ""
+
+msgid "گردی گوشه بزرگ (پیکسل)"
+msgstr ""
+
+msgid "حساب کاربری"
+msgstr ""
+
+msgid "منو"
+msgstr ""
+
+msgid "سفارش‌ها، دانلودها، کیف پول و پشتیبانی شما یک‌جا کنار هم است."
+msgstr ""
+
+msgid "بخش‌ها"
+msgstr ""
+
+msgid "%1$s سالم · %2$s هشدار · %3$s مشکل"
+msgstr ""
+
+msgid "CSS سفارشی"
+msgstr ""
+
+msgid "{site}: {amount} به کیف پول شما اضافه شد. موجودی: {balance}"
+msgstr ""
+
+msgid "{site}: پاسخ جدید در تیکت {ticket} ثبت شد."
+msgstr ""
+
+msgid "آخرین فعالیت‌های مدیران"
+msgstr ""
+
+msgid "آدرس هدایت بعد از ثبت‌نام"
+msgstr ""
+
+msgid "آدرس هدایت بعد از ورود"
+msgstr ""
+
+msgid "آمار"
+msgstr ""
+
+msgid "آیکون"
+msgstr ""
+
+msgid "آیکون‌ها SVG معتبر می‌سازند"
+msgstr ""
+
+msgid "ابزارها"
+msgstr ""
+
+msgid "اجازهٔ ثبت‌نام مشتری تازه"
+msgstr ""
+
+msgid "اجرای تست‌های خودکار"
+msgstr ""
+
+msgid "ارتباط با پشتیبانی"
+msgstr ""
+
+msgid "ارسال ایمیل"
+msgstr ""
+
+msgid "ارسال به نشانی شما"
+msgstr ""
+
+msgid "از {site} استفاده کنید."
+msgstr ""
+
+msgid "از {site} و {name} استفاده کنید."
+msgstr ""
+
+msgid "از {site} و {ticket} استفاده کنید."
+msgstr ""
+
+msgid "از {site}، {amount} و {balance} استفاده کنید."
+msgstr ""
+
+msgid "از {site}، {name} و {account_url} استفاده کنید."
+msgstr ""
+
+msgid "اصلی"
+msgstr ""
+
+msgid "اعتبار هدیهٔ ثبت‌نام (کیف پول)"
+msgstr ""
+
+msgid "اعتبار کد ورود (دقیقه)"
+msgstr ""
+
+msgid "اعتبارسنجی شمارهٔ موبایل"
+msgstr ""
+
+msgid "اعلان داخل پنل برای افزایش موجودی کیف پول"
+msgstr ""
+
+msgid "اعلان داخل پنل برای کسر از کیف پول"
+msgstr ""
+
+msgid "اعلان‌ها و رویدادها"
+msgstr ""
+
+msgid "امنیت و رمز عبور"
+msgstr ""
+
+msgid "اندازه"
+msgstr ""
+
+msgid "اندازه‌ی سایه‌ی سخت (پیکسل)"
+msgstr ""
+
+msgid "ایزوله‌سازی ورودی مخرب"
+msgstr ""
+
+msgid "ایمیل به مدیر برای سفارش و تیکت تازه"
+msgstr ""
+
+msgid "ایمیل به مدیر هنگام تیکت تازه"
+msgstr ""
+
+msgid "ایمیل به مدیر هنگام پاسخ مشتری"
+msgstr ""
+
+msgid "ایمیل به مشتری هنگام پاسخ پشتیبانی"
+msgstr ""
+
+msgid "ایمیل خوش‌آمد بعد از ثبت‌نام"
+msgstr ""
+
+msgid "ایمیل خوش‌آمدگویی پس از ثبت‌نام"
+msgstr ""
+
+msgid "ایمیل فرستنده"
+msgstr ""
+
+msgid "ایمیل و فاکتور"
+msgstr ""
+
+msgid "ایمیل پاسخ (Reply-To)"
+msgstr ""
+
+msgid "ایمیل‌ها"
+msgstr ""
+
+msgid "با ویرگول جدا کنید؛ خالی = بدون دکمهٔ پیشنهادی."
+msgstr ""
+
+msgid "با ویرگول جدا کنید؛ فقط پسوندهای امن شناخته‌شده پذیرفته می‌شوند."
+msgstr ""
+
+msgid ""
+"با پیامک، مشتری می‌تواند با کد یک‌بارمصرف وارد شود و از وضعیت سفارش باخبر "
+"شود. رمز پنل ملی‌پیامک را در تنظیمات ← پیامک وارد کنید."
+msgstr ""
+
+msgid "باز کردن سازندهٔ صفحه‌ها"
+msgstr ""
+
+msgid "بازنشانی"
+msgstr ""
+
+msgid "بازنشانی چیدمان صفحه‌ها"
+msgstr ""
+
+msgid ""
+"بازنشانی چیدمان، صفحه‌ها را به ظاهر پیش‌فرض برمی‌گرداند و به تنظیمات فروشگاه"
+" دست نمی‌زند."
+msgstr ""
+
+msgid "بازهٔ محدودیت ورود (دقیقه)"
+msgstr ""
+
+msgid "بازپرداخت سفارش"
+msgstr ""
+
+msgid "بدون سایه"
+msgstr ""
+
+msgid "برای ادامه باید قوانین و مقررات را بپذیرید."
+msgstr ""
+
+msgid "برای درگاه پرداخت توصیه می‌شود."
+msgstr ""
+
+msgid "بررسی محیط"
+msgstr ""
+
+msgid "بررسی همهٔ تنظیمات"
+msgstr ""
+
+msgid "برون‌ریزی"
+msgstr ""
+
+msgid "برچسب"
+msgstr ""
+
+msgid "برگشت"
+msgstr ""
+
+msgid "بزرگ"
+msgstr ""
+
+msgid "بستن خودکار تیکت پاسخ‌داده‌شده پس از (روز)"
+msgstr ""
+
+msgid "بستن موقت فروشگاه"
+msgstr ""
+
+msgid "بنفش"
+msgstr ""
+
+msgid "به {site} خوش آمدید"
+msgstr ""
+
+msgid "به {site} خوش آمدید! حساب شما ساخته شد."
+msgstr ""
+
+msgid "بین ۱ تا ۳۰."
+msgstr ""
+
+msgid "بین ۱۵ تا ۳۰۰."
+msgstr ""
+
+msgid "بین ۴ تا ۸."
+msgstr ""
+
+msgid "بین ۶ تا ۶۴."
+msgstr ""
+
+msgid "تبدیل ارقام فارسی و انگلیسی"
+msgstr ""
+
+msgid "تست‌ها فقط‌خواندنی‌اند و داده‌ای نمی‌نویسند."
+msgstr ""
+
+msgid "تست‌های خودکار"
+msgstr ""
+
+msgid "تصویر"
+msgstr ""
+
+msgid "تصویر پس‌زمینه"
+msgstr ""
+
+msgid "تصویر پس‌زمینه‌ی کنار فرم ورود"
+msgstr ""
+
+msgid "تعداد ارقام کد ورود"
+msgstr ""
+
+msgid "تعداد تراکنش در هر صفحه"
+msgstr ""
+
+msgid "تعداد تلاش مجاز از هر آی‌پی در بازهٔ زیر."
+msgstr ""
+
+msgid "تغییرات ذخیره‌نشده"
+msgstr ""
+
+msgid "تقریباً تیز"
+msgstr ""
+
+msgid "تنظیمات ذخیره شد"
+msgstr ""
+
+msgid "تنظیمات پیش‌فرض کامل‌اند"
+msgstr ""
+
+msgid "تیکت"
+msgstr ""
+
+msgid "ثبت‌نام یا ورود با پیامک را مشخص کنید"
+msgstr ""
+
+msgid "ثبت‌نام، ورود و رمز عبور"
+msgstr ""
+
+msgid "جدول‌های دیتابیس"
+msgstr ""
+
+msgid "جدید"
+msgstr ""
+
+msgid "حافظهٔ PHP"
+msgstr ""
+
+msgid "حداقل طول رمز"
+msgstr ""
+
+msgid "حداقل طول رمز عبور"
+msgstr ""
+
+msgid "حداکثر %s نوع کالا در سبد مجاز است."
+msgstr ""
+
+msgid "حداکثر تعداد پیوست در هر پیام"
+msgstr ""
+
+msgid "حداکثر تلاش برای واردکردن کد"
+msgstr ""
+
+msgid "حداکثر تلاش ورود"
+msgstr ""
+
+msgid "حداکثر تیکت باز برای هر کاربر"
+msgstr ""
+
+msgid "حداکثر تیکت تازه در ساعت برای هر آی‌پی"
+msgstr ""
+
+msgid "حداکثر ثبت‌نام در ساعت از هر آی‌پی"
+msgstr ""
+
+msgid "حداکثر حجم هر پیوست (مگابایت)"
+msgstr ""
+
+msgid "حداکثر درخواست بازیابی رمز در ساعت از هر آی‌پی"
+msgstr ""
+
+msgid "حداکثر درخواست کد در ساعت برای هر شماره"
+msgstr ""
+
+msgid "حداکثر درخواست کد پیامکی در ساعت از هر آی‌پی"
+msgstr ""
+
+msgid "حساب کاربری مشتری‌ها"
+msgstr ""
+
+msgid "خالی = ایمیل مدیر وردپرس."
+msgstr ""
+
+msgid "خالی = مثل بعد از ورود."
+msgstr ""
+
+msgid "خالی = پنل کاربری. مثال: /shop/"
+msgstr ""
+
+msgid "خالی = پیش‌فرض وردپرس. بهتر است با دامنهٔ سایت یکی باشد."
+msgstr ""
+
+msgid "خریدار"
+msgstr ""
+
+msgid ""
+"خلاصهٔ آنچه وارد کرده‌اید و موارد نیازمند توجه. با «پایان و ذخیره» همه‌چیز "
+"اعمال می‌شود."
+msgstr ""
+
+msgid "خودکار"
+msgstr ""
+
+msgid "خوش‌آمدگویی"
+msgstr ""
+
+msgid "خیلی پررنگ"
+msgstr ""
+
+msgid "دانلود تنظیمات (JSON)"
+msgstr ""
+
+msgid "دانلود فوری پس از پرداخت موفق"
+msgstr ""
+
+msgid "دانلود و کیف پول"
+msgstr ""
+
+msgid "دانلود چیدمان صفحه‌ها (JSON)"
+msgstr ""
+
+msgid ""
+"در Google Cloud Console یک OAuth Client از نوع Web بسازید و این آدرس را در "
+"Authorized redirect URIs ثبت کنید:"
+msgstr ""
+
+msgid "درون‌ریزی"
+msgstr ""
+
+msgid "درون‌ریزی انجام شد."
+msgstr ""
+
+msgid "درون‌ریزی تنظیمات"
+msgstr ""
+
+msgid "درون‌ریزی چیدمان صفحه‌ها"
+msgstr ""
+
+msgid "دسته"
+msgstr ""
+
+msgid "دوباره تلاش کنید"
+msgstr ""
+
+msgid "دکمه"
+msgstr ""
+
+msgid "دکمه‌ها"
+msgstr ""
+
+msgid "ذخیره شد"
+msgstr ""
+
+msgid "راه‌انداز سریع ذخیره شد"
+msgstr ""
+
+msgid "رمز باید حرف بزرگ داشته باشد"
+msgstr ""
+
+msgid "رمز باید عدد داشته باشد"
+msgstr ""
+
+msgid "رمز باید نماد داشته باشد"
+msgstr ""
+
+msgid "رمز عبور باید دست‌کم %s نویسه باشد."
+msgstr ""
+
+msgid "رمز عبور باید دست‌کم یک حرف بزرگ انگلیسی داشته باشد."
+msgstr ""
+
+msgid "رمز عبور باید دست‌کم یک عدد داشته باشد."
+msgstr ""
+
+msgid "رمز عبور باید دست‌کم یک نماد (مثل ! یا @) داشته باشد."
+msgstr ""
+
+msgid "رمز عبور حتماً حرف بزرگ انگلیسی داشته باشد"
+msgstr ""
+
+msgid "رمز عبور حتماً عدد داشته باشد"
+msgstr ""
+
+msgid "رمز عبور حتماً نماد داشته باشد"
+msgstr ""
+
+msgid "رمز فعلی درست نیست."
+msgstr ""
+
+msgid "رنگ سایدبار"
+msgstr ""
+
+msgid "رنگ سایدبار پنل کاربری"
+msgstr ""
+
+msgid "رنگ هر گزینه را انتخاب کنید (نام‌های رایج خودکار تشخیص داده می‌شوند)."
+msgstr ""
+
+msgid "رنگ‌ها"
+msgstr ""
+
+msgid "روش پرداخت فعال"
+msgstr ""
+
+msgid ""
+"روی تمام صفحه‌های فروشگاه و پنل اعمال می‌شود. برچسب‌های HTML حذف می‌شوند."
+msgstr ""
+
+msgid "رویداد"
+msgstr ""
+
+msgid "زمان"
+msgstr ""
+
+msgid "زیاد"
+msgstr ""
+
+msgid "زیرعنوان"
+msgstr ""
+
+msgid "سئو"
+msgstr ""
+
+msgid "ساخت یا تعمیر صفحه‌های ناقص"
+msgstr ""
+
+msgid "ساختار «ساده» فعال است."
+msgstr ""
+
+msgid "سازندهٔ صفحه‌ها"
+msgstr ""
+
+msgid "سالم"
+msgstr ""
+
+msgid "سایدبار"
+msgstr ""
+
+msgid "سایه"
+msgstr ""
+
+msgid "سبد"
+msgstr ""
+
+msgid "سبز"
+msgstr ""
+
+msgid "ستون"
+msgstr ""
+
+msgid "سفارش شما ثبت شد"
+msgstr ""
+
+msgid "سفارش شما در حال ثبت است؛ چند ثانیه صبر کنید."
+msgstr ""
+
+msgid "سقف استفادهٔ این کد تخفیف تمام شده است."
+msgstr ""
+
+msgid "سلام، {name}"
+msgstr ""
+
+msgid "شارژ و تراکنش‌ها"
+msgstr ""
+
+msgid "شامل در قیمت"
+msgstr ""
+
+msgid "شمارهٔ فرستنده"
+msgstr ""
+
+msgid "شمارهٔ موبایل در ثبت‌نام اجباری باشد"
+msgstr ""
+
+msgid "شکل دکمه‌ها"
+msgstr ""
+
+msgid "صفحه"
+msgstr ""
+
+msgid "صفحهٔ تسویه‌حساب"
+msgstr ""
+
+msgid "صفحهٔ ورود و ثبت‌نام"
+msgstr ""
+
+msgid "صفحهٔ ورود و پنل کاربری را بررسی کنید"
+msgstr ""
+
+msgid "صفحه‌های فروشگاه"
+msgstr ""
+
+msgid "صفحه‌های ناقص ساخته شدند."
+msgstr ""
+
+msgid "ضخامت خط دور کارت‌ها و دکمه‌ها (پیکسل)"
+msgstr ""
+
+msgid "طراحی با ویجت"
+msgstr ""
+
+msgid "عملیات روی کد تخفیف"
+msgstr ""
+
+msgid "عملیات نامعتبر."
+msgstr ""
+
+msgid "عنوان صفحه"
+msgstr ""
+
+msgid "فاصله"
+msgstr ""
+
+msgid "فاصلهٔ ارسال دوبارهٔ کد (ثانیه)"
+msgstr ""
+
+msgid "فاکتور"
+msgstr ""
+
+msgid "فایل در حساب شما ذخیره می‌ماند"
+msgstr ""
+
+msgid "فایل معتبر نبود."
+msgstr ""
+
+msgid "فایل‌های خریداری‌شده"
+msgstr ""
+
+msgid "فروشگاه و سبد خرید"
+msgstr ""
+
+msgid "فعالیت‌ها"
+msgstr ""
+
+msgid "فقط برای ملی‌پیامک."
+msgstr ""
+
+msgid "فونت"
+msgstr ""
+
+msgid "فونت و گوشه‌ها"
+msgstr ""
+
+msgid "فیزیکی؛ ارسال به نشانی شما"
+msgstr ""
+
+msgid "قالب سایت را کنار می‌زند (پیشنهادی)"
+msgstr ""
+
+msgid "قلب"
+msgstr ""
+
+msgid "قوانین و مقررات"
+msgstr ""
+
+msgid "قیمت قالب‌بندی می‌شود"
+msgstr ""
+
+msgid "قیمت نهایی"
+msgstr ""
+
+msgid "لاگ فعالیت‌ها"
+msgstr ""
+
+msgid "مبلغ‌های پیشنهادی شارژ"
+msgstr ""
+
+msgid "متن «بدون اعلان»"
+msgstr ""
+
+msgid "متن «بدون تراکنش»"
+msgstr ""
+
+msgid "متن «بدون تیکت»"
+msgstr ""
+
+msgid "متن «بدون دانلود»"
+msgstr ""
+
+msgid "متن «بدون سفارش»"
+msgstr ""
+
+msgid "متن «علاقه‌مندی خالی»"
+msgstr ""
+
+msgid "متن ایمیل"
+msgstr ""
+
+msgid "متن ایمیل خوش‌آمدگویی"
+msgstr ""
+
+msgid "متن صفحهٔ ورود"
+msgstr ""
+
+msgid "متن پیامک تیکت"
+msgstr ""
+
+msgid "متن پیامک خوش‌آمدگویی"
+msgstr ""
+
+msgid "متن پیامک کیف پول"
+msgstr ""
+
+msgid "مجازی؛ دانلود از پنل پس از پرداخت"
+msgstr ""
+
+msgid "محتوا"
+msgstr ""
+
+msgid "محتوای فایل JSON را اینجا بچسبانید."
+msgstr ""
+
+msgid "مرور نهایی"
+msgstr ""
+
+msgid "مشاهده و چاپ فاکتور"
+msgstr ""
+
+msgid "مشاهدهٔ محصول"
+msgstr ""
+
+msgid "مشتری بتواند تیکت بسته را دوباره باز کند"
+msgstr ""
+
+msgid "مشتری بتواند تیکت را ببندد"
+msgstr ""
+
+msgid "مشکل"
+msgstr ""
+
+msgid "معمولی"
+msgstr ""
+
+msgid "موبایل"
+msgstr ""
+
+msgid "موجود"
+msgstr ""
+
+msgid "موضوع ایمیل"
+msgstr ""
+
+msgid "موضوع ایمیل خوش‌آمدگویی"
+msgstr ""
+
+msgid "موفقیت"
+msgstr ""
+
+msgid "نارنجی"
+msgstr ""
+
+msgid "نام و لوگوی فروشگاه."
+msgstr ""
+
+msgid "نام، ایمیل و رمز"
+msgstr ""
+
+msgid "نرم"
+msgstr ""
+
+msgid "نسخهٔ وردپرس"
+msgstr ""
+
+msgid "نشانی"
+msgstr ""
+
+msgid "نظرات و امتیاز"
+msgstr ""
+
+msgid "نمایش رمز عبور"
+msgstr ""
+
+msgid "نمایش مبلغ و تاریخ"
+msgstr ""
+
+msgid "نمایش پنل"
+msgstr ""
+
+msgid "نمایش: خودکار"
+msgstr ""
+
+msgid "نمایش: دایره‌های رنگ"
+msgstr ""
+
+msgid "نمایش: لیست کشویی"
+msgstr ""
+
+msgid "نمودار"
+msgstr ""
+
+msgid "نمودار فروش"
+msgstr ""
+
+msgid "هدیه"
+msgstr ""
+
+msgid "هدیهٔ ثبت‌نام"
+msgstr ""
+
+msgid "هدیهٔ ثبت‌نام به کیف پول"
+msgstr ""
+
+msgid "هزینهٔ ارسال پیشرفته"
+msgstr ""
+
+msgid "هشدار"
+msgstr ""
+
+msgid "همهٔ رویدادها"
+msgstr ""
+
+msgid ""
+"همهٔ صفحه‌ها (صفحهٔ اصلی، فروشگاه، محصول، سبد، تسویه، ورود و پنل کاربری) را "
+"با ویجت و کشیدن‌ورها‌کردن بچینید."
+msgstr ""
+
+msgid ""
+"همین رنگ‌ها را زنده در «سازندهٔ صفحه‌ها ← ظاهر و رنگ» هم می‌توانید تغییر "
+"دهید."
+msgstr ""
+
+msgid "هنوز فعالیتی ثبت نشده است."
+msgstr ""
+
+msgid "هویت برند"
+msgstr ""
+
+msgid "ورود به حساب"
+msgstr ""
+
+msgid "ورود و ثبت‌نام با گوگل"
+msgstr ""
+
+msgid "وزن عنوان‌ها"
+msgstr ""
+
+msgid "وسط"
+msgstr ""
+
+msgid "وضعیت سفارش %1$s: %2$s ← %3$s"
+msgstr ""
+
+msgid "وضعیت سیستم"
+msgstr ""
+
+msgid "وضعیت‌های سفارش تعریف شده‌اند"
+msgstr ""
+
+msgid "وضعیت‌هایی که مشتری می‌تواند سفارش را لغو کند"
+msgstr ""
+
+msgid "وضعیت‌هایی که پیامک می‌گیرند"
+msgstr ""
+
+msgid "پایین"
+msgstr ""
+
+msgid "پرداخت امن"
+msgstr ""
+
+msgid "پسوندهای مجاز پیوست"
+msgstr ""
+
+msgid "پشتیبانی پس از خرید"
+msgstr ""
+
+msgid "پنل داخل محتوای برگه و قالب سایت نشان داده می‌شود"
+msgstr ""
+
+msgid "پنل کاربری"
+msgstr ""
+
+msgid "پنهان"
+msgstr ""
+
+msgid "پنهان کردن رمز عبور"
+msgstr ""
+
+msgid "پوشهٔ بارگذاری"
+msgstr ""
+
+msgid "پیامک"
+msgstr ""
+
+msgid "پیامک خوش‌آمدگویی پس از ثبت‌نام"
+msgstr ""
+
+msgid "پیامک سفارش فقط برای وضعیت‌های انتخاب‌شده ارسال می‌شود."
+msgstr ""
+
+msgid "پیامک شارژ کیف پول"
+msgstr ""
+
+msgid "پیامک و اعلان‌ها"
+msgstr ""
+
+msgid "پیامک پاسخ پشتیبانی به تیکت"
+msgstr ""
+
+msgid "پیشرفته"
+msgstr ""
+
+msgid "پیش‌فرض"
+msgstr ""
+
+msgid "پیش‌نمایش"
+msgstr ""
+
+msgid "پیش‌نمایش زنده"
+msgstr ""
+
+msgid "پیوند یکتا"
+msgstr ""
+
+msgid ""
+"پیوند یکتای وردپرس روی «ساده» است؛ برای آدرس‌های تمیز از تنظیمات ← پیوندهای "
+"یکتا یک ساختار دیگر انتخاب کنید."
+msgstr ""
+
+msgid "پیگیری سفارش از پنل کاربری"
+msgstr ""
+
+msgid "پیگیری و پرداخت"
+msgstr ""
+
+msgid "چگونه مشتری‌ها ثبت‌نام کنند، وارد شوند و حسابشان چه شکلی باشد."
+msgstr ""
+
+msgid "چیدمان صفحه‌ها"
+msgstr ""
+
+msgid "چیدمان صفحه‌ها بازنشانی شد."
+msgstr ""
+
+msgid "کارت محصول"
+msgstr ""
+
+msgid "کارت‌ها"
+msgstr ""
+
+msgid "کد تخفیف در این فروشگاه غیرفعال است."
+msgstr ""
+
+msgid "کد تخفیف ذخیره شد"
+msgstr ""
+
+msgid "کد محصول"
+msgstr ""
+
+msgid "کد ورود و ایمیل‌ها"
+msgstr ""
+
+msgid "کلیدهای API و رمزها در فایل خروجی قرار نمی‌گیرند."
+msgstr ""
+
+msgid "کنار"
+msgstr ""
+
+msgid "کوچک"
+msgstr ""
+
+msgid "کپسولی (کاملاً گرد)"
+msgstr ""
+
+msgid "کیف پول و سفارش‌ها"
+msgstr ""
+
+msgid "کیف پول و پشتیبانی"
+msgstr ""
+
+msgid "گرد"
+msgstr ""
+
+msgid "گردی متوسط"
+msgstr ""
+
+msgid "گزینه‌ها؛ هر کدام در یک خط"
+msgstr ""
+
+msgid "گوشه‌ها"
+msgstr ""
+
+msgid "گوشه‌گرد (مطابق گردی متوسط)"
+msgstr ""
+
+msgid "یا"
+msgstr ""
+
+msgid "۰ تا ۱۴. «۰» یعنی بدون سایه."
+msgstr ""
+
+msgid "۰ تا ۴. «۰» یعنی بدون خط دور (حالت نرم)."
+msgstr ""
+
+msgid "۰ یعنی بدون هدیه."
+msgstr ""
+
+msgid "۰ یعنی غیرفعال. فقط یک‌بار برای هر کاربر ثبت می‌شود."
+msgstr ""
+
+msgid "۰ یعنی نامحدود."
+msgstr ""
+
+msgid "۹۰ روز"
+msgstr ""
+
+msgid "۹۰ روز اخیر نگه‌داری می‌شود"
+msgstr ""
+
+msgid "درگاه نکست‌پی"
+msgstr ""
+
+msgid "عنوان درگاه نکست‌پی"
+msgstr ""
+
+msgid "کلید API نکست‌پی"
+msgstr ""
+
+msgid "درگاه پی‌دات‌آی‌آر (Pay.ir)"
+msgstr ""
+
+msgid "عنوان درگاه Pay.ir"
+msgstr ""
+
+msgid "کلید API پی‌دات‌آی‌آر"
+msgstr ""
+
+msgid "برای تست مقدار test را بنویسید."
+msgstr ""
+
+msgid "درگاه وندار"
+msgstr ""
+
+msgid "عنوان درگاه وندار"
+msgstr ""
+
+msgid "کلید API وندار"
+msgstr ""
+
+msgid "آدرس بازگشت باید با دامنهٔ تأییدشده در وندار یکی باشد."
+msgstr ""
+
+msgid "درگاه مستقیم بانک سامان (SEP)"
+msgstr ""
+
+msgid "نیاز به قرارداد پذیرندگی و ثبت آی‌پی سرور نزد بانک."
+msgstr ""
+
+msgid "عنوان درگاه سامان"
+msgstr ""
+
+msgid "شمارهٔ ترمینال سامان"
+msgstr ""
+
+msgid "درگاه مستقیم بانک ملت (به‌پرداخت)"
+msgstr ""
+
+msgid "نیاز به افزونهٔ PHP SOAP، قرارداد پذیرندگی و ثبت آی‌پی سرور نزد بانک."
+msgstr ""
+
+msgid "عنوان درگاه ملت"
+msgstr ""
+
+msgid "شمارهٔ ترمینال ملت"
+msgstr ""
+
+msgid "نام کاربری ملت"
+msgstr ""
+
+msgid "رمز عبور ملت"
+msgstr ""
+
+msgid "درگاه مستقیم بانک پارسیان"
+msgstr ""
+
+msgid "عنوان درگاه پارسیان"
+msgstr ""
+
+msgid "پین‌کد پارسیان (LoginAccount)"
+msgstr ""
+
+msgid "ادامه"
+msgstr ""
+
+msgid "تم طراحی"
+msgstr ""
+
+msgid "تم"
+msgstr ""
+
+msgid ""
+"هویت بصری همهٔ بخش‌ها: ویترین، پنل کاربری، پیشخوان، سازنده، ایمیل و فاکتور. "
+"با انتخاب هر تم، رنگ‌ها و شکل‌ها پر می‌شوند و بعد هرکدام را می‌توانید "
+"جداگانه تغییر دهید."
+msgstr ""
+
+msgid "رنگ تأکیدی"
+msgstr ""
+
+msgid "نشان‌ها، برجسته‌سازی‌ها و جزئیات تزئینی."
+msgstr ""
+
+msgid "فونت تیترها"
+msgstr ""
+
+msgid "یکان‌بخ برای تیترهای درشت و خاص؛ وزیرمتن برای ظاهر یکدست با متن."
+msgstr ""
+
+msgid "یکان‌بخ (درشت و خاص)"
+msgstr ""
+
+msgid "وزیرمتن (همان فونت متن)"
+msgstr ""
+
+msgid "حالت نمایش فروشگاه"
+msgstr ""
+
+msgid "هر تم نسخهٔ روشن و تیرهٔ مخصوص خودش را دارد."
+msgstr ""
+
+msgid "حالت نمایش پیشخوان"
+msgstr ""
+
+msgid "ظاهر صفحه‌های مدیریت فروشگاه."
+msgstr ""
+
+msgid ""
+"تم طراحی فروشگاه را انتخاب کنید؛ بعداً از تنظیمات یا سازندهٔ صفحه‌ها هر بخشش"
+" قابل‌تغییر است."
+msgstr ""
+
+msgid "رنگ اصلی دلخواه"
+msgstr ""
+
+msgid "اختیاری؛ به‌جای رنگ اصلی تم استفاده می‌شود."
+msgstr ""
+
+msgid "رنگ دلخواه من"
+msgstr ""
+
+msgid "مرکب"
+msgstr ""
+
+msgid "بلوک"
+msgstr ""
+
+msgid "شب‌زر"
+msgstr ""
+
+msgid "لوکس و آرام"
+msgstr ""
+
+msgid ""
+"سبز عمیق با تأکید برنجی، فضای خالی زیاد و سایه‌های نرم. گران‌قیمت و بی‌ادعا."
+msgstr ""
+
+msgid "پاپ"
+msgstr ""
+
+msgid ""
+"هویت بصری همهٔ بخش‌ها. با انتخاب هر تم، رنگ‌ها و شکل‌ها پر می‌شوند و بعد "
+"هرکدام را می‌توانید جداگانه تغییر دهید."
+msgstr ""
+
+msgid ""
+"پیش‌نمایش زیر با هر تغییر رنگ، گوشه، دکمه و سایه در همین صفحه به‌روز می‌شود."
+" برای چیدمان صفحه‌ها از «سازندهٔ صفحه‌ها» استفاده کنید."
+msgstr ""
+
+msgid "۲۰٪ تخفیف"
+msgstr ""
+
+msgid "دستهٔ نمونه"
+msgstr ""
+
+msgid "محصول نمونه"
+msgstr ""
+
+msgid "فرم و نشان‌ها"
+msgstr ""
+
+msgid "سارا احمدی"
+msgstr ""
+
+msgid "تکمیل‌شده"
+msgstr ""
+
+msgid "لغوشده"
+msgstr ""
+
+msgid "دکمهٔ اصلی"
+msgstr ""
+
+msgid "دکمهٔ ثانویه"
+msgstr ""
+
+msgid "دستگاه"
+msgstr ""
+
+msgid "پررنگ"
+msgstr ""
+
+msgid ""
+"سلام {name} عزیز،\\nحساب شما در {site} ساخته شد. از خرید و همراهی شما "
+"سپاسگزاریم."
+msgstr ""
+
+msgid "فعال‌سازی"
+msgstr ""
+
+msgid "هیچ روش پرداختی فعال نیست؛ مشتری نمی‌تواند خرید را کامل کند."
+msgstr ""
+
+msgid ""
+"زرین‌پال فعال شده ولی مرچنت‌کد خالی است؛ با ذخیره، درگاه غیرفعال می‌ماند."
+msgstr ""
+
+msgid "کارت‌به‌کارت فعال است ولی اطلاعات کارت خالی است."
+msgstr ""
+
+msgid "ثبت‌نام مشتری تازه بسته است؛ فقط کاربران موجود می‌توانند وارد شوند."
+msgstr ""
+
+msgid "موبایل اجباری است ولی پیامک فعال نیست؛ شماره تأیید نمی‌شود."
+msgstr ""
+
+msgid "ورود با کد پیامکی روشن است ولی پیامک فعال نیست."
+msgstr ""
+
+msgid "پیامک فعال است ولی کلید API خالی است."
+msgstr ""
+
+msgid "برای ملی‌پیامک نام کاربری پنل را وارد کنید."
+msgstr ""
+
+msgid "حداقل طول رمز کمتر از ۸ نویسه است."
+msgstr ""
+
+msgid "ایمیل مدیر خالی است؛ از ایمیل مدیر وردپرس استفاده می‌شود."
+msgstr ""
+
+msgid "نیازمند توجه"
+msgstr ""
+
+msgid "همه‌چیز آماده است"
+msgstr ""
+
+msgid "موردی پیدا نشد. می‌توانید ذخیره کنید."
+msgstr ""
+
+msgid "گزینه"
+msgstr ""
+
+msgid "خاموش"
+msgstr ""
+
+msgid "ویپی بیلدر"
+msgstr ""
+
+msgid "فاکتور، ایمیل و پیامک سفارش‌ها می‌خواهید؟"
+msgstr ""
+
+msgid "بازگشت وجه به کیف پول نیاز به افزودنی کیف پول دارد."
+msgstr ""
+
+msgid "آمار و امکانات بیشتر می‌خواهید؟"
+msgstr ""
+
+msgid "افزودنی کیف پول نصب نیست."
+msgstr ""
+
+msgid "درگاه‌های پرداخت بیشتر"
+msgstr ""
+
+msgid ""
+"آیدی‌پی، پی‌پینگ، نکست‌پی، Pay.ir، وندار و درگاه مستقیم بانک‌های سامان، ملت "
+"و پارسیان."
+msgstr ""
+
+msgid "تم‌های طراحی"
+msgstr ""
+
+msgid ""
+"سه تم آمادهٔ دیگر (مرکب، بلوک، پاپ) برای ویترین، پنل کاربری، ایمیل و فاکتور."
+msgstr ""
+
+msgid ""
+"ویپی بیلدر: چیدمان قابل‌کشیدن ویترین، محصول، سبد، تسویه‌حساب و پنل کاربری، "
+"منوساز و بلوک‌های گوتنبرگ."
+msgstr ""
+
+msgid ""
+"موجودی کاربر، شارژ آنلاین، پرداخت سفارش از کیف پول، هدیهٔ ثبت‌نام و دفتر "
+"تراکنش‌ها."
+msgstr ""
+
+msgid "تیکت‌ها (پشتیبانی)"
+msgstr ""
+
+msgid ""
+"سامانهٔ پشتیبانی با دپارتمان، اولویت، پیوست فایل، بستن خودکار و اعلان پاسخ."
+msgstr ""
+
+msgid "دکمهٔ قلب روی کارت محصول و بخش «علاقه‌مندی‌ها» در پنل کاربری."
+msgstr ""
+
+msgid "نظر و ستارهٔ محصول، تأیید پیش از انتشار و محدودیت به خریداران."
+msgstr ""
+
+msgid "ایمیل و اعلان‌ها"
+msgstr ""
+
+msgid ""
+"ایمیل‌های سفارش، خوش‌آمدگویی و تیکت، به‌علاوهٔ اعلان‌های داخل پنل کاربری."
+msgstr ""
+
+msgid ""
+"کاوه‌نگار، ملی‌پیامک و اس‌ام‌اس‌آی‌آر: کد ورود، تغییر وضعیت سفارش و پیام‌های"
+" خودکار."
+msgstr ""
+
+msgid "ورود و ثبت‌نام اختصاصی"
+msgstr ""
+
+msgid ""
+"صفحهٔ ورود و ثبت‌نام برندشده، ورود با کد پیامکی و گوگل، محدودیت تلاش و سیاست"
+" رمز عبور."
+msgstr ""
+
+msgid "فاکتور چاپی و PDF-ready برای هر سفارش با ظاهر قابل‌تنظیم."
+msgstr ""
+
+msgid "کنترل‌های فروشگاه"
+msgstr ""
+
+msgid ""
+"بستن موقت فروشگاه، هزینهٔ ارسال پیشرفته، قوانین سبد و سفارش، سئو و "
+"پشتیبان‌گیری از تنظیمات."
+msgstr ""
+
+msgid "آمار و گزارش‌ها"
+msgstr ""
+
+msgid "نمودار فروش، پرفروش‌ها و گزارش درآمد در پیشخوان."
+msgstr ""
+
+msgid "امکانات بیشتری می‌خواهید؟"
+msgstr ""
+
+msgid "افزودنی"
+msgstr ""
+
+msgid "را بگیرید"
+msgstr ""
+
+msgid "به نسخهٔ پرو ارتقا دهید"
+msgstr ""
+
+msgid "درگاه‌های بیشتر می‌خواهید؟"
+msgstr ""
+
+msgid "تم‌ها و چیدمان بیشتر می‌خواهید؟"
+msgstr ""
+
+msgid "کنترل‌های پیشرفته‌تر فروشگاه می‌خواهید؟"
+msgstr ""
+
+msgid "هزینهٔ ارسال پیشرفته و قوانین سفارش می‌خواهید؟"
+msgstr ""
+
+msgid "امکانات بیشتری برای پنل کاربری می‌خواهید؟"
+msgstr ""
+
+msgid "آمار و کنترل‌های بیشتر می‌خواهید؟"
+msgstr ""
+
+msgid "سفارش‌ها و متن‌ها"
+msgstr ""
+
+msgid "افزودنی‌ها"
+msgstr ""
+
+msgid "ارتقا به پرو"
+msgstr ""
+
+msgid "نسخهٔ هسته (رایگان)"
+msgstr ""
+
+msgid "%1$s افزودنی از %2$s فعال است."
+msgstr ""
+
+msgid ""
+"هسته شامل محصولات، سبد خرید، تسویه‌حساب، سفارش‌ها، پنل کاربری ساده، یک تم و "
+"درگاه‌های زرین‌پال و زیبال است. هر امکان دیگر را می‌توانید جداگانه به‌صورت "
+"افزودنی نصب کنید، یا با نسخهٔ پرو همهٔ آن‌ها را یک‌جا داشته باشید."
+msgstr ""
+
+msgid "ارتقا به نسخهٔ پرو"
+msgstr ""
+
+msgid "نصب نشده"
+msgstr ""
+
+msgid "دریافت افزودنی"
+msgstr ""
+
+msgid "دیدن همهٔ افزودنی‌ها"
+msgstr ""
+
+msgid "دریافت سازندهٔ صفحه‌ها"
+msgstr ""
+
+msgid "این بخش در افزودنی «%s» است"
+msgstr ""
+
+msgid "برای دسترسی، افزودنی را بگیرید یا به نسخهٔ پرو ارتقا دهید."
+msgstr ""
+
+# WooCommerce migration
+msgid "انتقال از ووکامرس"
+msgstr ""
+
+msgid "واحد پول «هزار تومان/هزار ریال» در ویپی شاپ وجود ندارد؛ قیمت‌ها هنگام انتقال محصولات به واحد اصلی تبدیل می‌شوند."
+msgstr ""
+
+msgid "واحد پول و قالب نمایش قیمت"
+msgstr ""
+
+msgid "فایل بیش از یک نرخ مالیات دارد؛ ویپی شاپ یک نرخ واحد دارد و نرخ اول مناسب (ایران یا بدون کشور) انتخاب شد."
+msgstr ""
+
+msgid "نظرات محصول"
+msgstr ""
+
+msgid "روش‌های پرداخت (فقط روشن/خاموش و عنوان)"
+msgstr ""
+
+msgid "شناسهٔ پذیرنده/کلید درگاه‌ها در بلوپرینت نیست؛ بعد از انتقال در تنظیمات > پرداخت وارد کنید."
+msgstr ""
+
+msgid "درگاه‌هایی که معادل مستقیم در ویپی شاپ ندارند منتقل نشدند: %s"
+msgstr ""
+
+msgid "، "
+msgstr ""
+
+msgid "مناطق و هزینهٔ ارسال"
+msgstr ""
+
+msgid "مناطق ارسال فعلی فروشگاه با این فهرست جایگزین می‌شوند."
+msgstr ""
+
+msgid " هزینهٔ برخی روش‌ها در فایل نبود (۰ ثبت می‌شود)؛ پس از اعمال، در تنظیمات > ارسال بررسی کنید."
+msgstr ""
+
+msgid "افزونه‌ها/پوسته‌های فهرست‌شده در فایل منتقل نمی‌شوند: %s"
+msgstr ""
+
+msgid "گام‌های بلوپرینت که معادلی در ویپی شاپ ندارند و نادیده گرفته شدند: %s"
+msgstr ""
+
+msgid "منطقه %s"
+msgstr ""
+
+msgid "انتقال از ووکامرس انجام شد"
+msgstr ""
+
+msgid "دسته «%1$s»: %2$s"
+msgstr ""
+
+msgid "محصول «%1$s»: %2$s"
+msgstr ""
+
+msgid "محصول متغیر بدون ترکیب معتبر بود؛ به‌صورت ساده منتقل شد."
+msgstr ""
+
+msgid "محصول گروهی است و قیمت ندارد؛ پیش‌نویس منتقل شد."
+msgstr ""
+
+msgid "محصول بیرونی است؛ به‌صورت ساده (بدون پیوند خرید) منتقل شد."
+msgstr ""
+
+msgid "قیمت نداشت؛ به‌صورت پیش‌نویس منتقل شد."
+msgstr ""
+
+msgid "%s فایل دانلودی داشت؛ فقط اولی منتقل شد."
+msgstr ""
+
+msgid "تعداد ترکیب‌های یکی از متغیرها زیاد بود و بخشی نادیده گرفته شد."
+msgstr ""
+
+msgid "کد «%s» نویسه‌های مجاز (حروف و عدد انگلیسی) ندارد."
+msgstr ""
+
+msgid "کد %s مبلغ تخفیف ندارد (مثلاً فقط ارسال رایگان) و منتقل نشد."
+msgstr ""
+
+msgid "%s کد از نوع «تخفیف روی هر محصول» بود؛ به‌صورت تخفیف روی کل سبد منتقل شد."
+msgstr ""
+
+msgid "%s کد محدودیت محصول/دسته/یک‌بار-مصرف داشت که در ویپی شاپ وجود ندارد؛ بدون محدودیت منتقل شد."
+msgstr ""
+
+msgid "جدول نظرات وجود ندارد."
+msgstr ""
+
+msgid "سفارش %1$s: %2$s"
+msgstr ""
+
+msgid "وضعیت‌های سفارشی به نزدیک‌ترین وضعیت ویپی شاپ نگاشت شدند: %s"
+msgstr ""
+
+msgid "سفارش %s آیتمی نداشت؛ فقط مبلغ و اطلاعات مشتری منتقل شد."
+msgstr ""
+
+msgid "منتقل‌شده از ووکامرس · سفارش شمارهٔ %s"
+msgstr ""
+
+msgid "شناسهٔ تراکنش"
+msgstr ""
+
+msgid "سفارش %s ذخیره نشد."
+msgstr ""
+
+msgid "فایلی انتخاب نشد."
+msgstr ""
+
+msgid "فایل باید JSON و کمتر از ۵ مگابایت باشد."
+msgstr ""
+
+msgid "این فایل بلوپرینت معتبر ووکامرس نیست (کلید steps پیدا نشد)."
+msgstr ""
+
+msgid "فایل خوانده شد؛ موارد را بررسی و اعمال کنید."
+msgstr ""
+
+msgid "مهلت بررسی تمام شد؛ فایل را دوباره بارگذاری کنید."
+msgstr ""
+
+msgid "تنظیمات بلوپرینت ووکامرس اعمال شد"
+msgstr ""
+
+msgid "%s گروه تنظیمات اعمال شد."
+msgstr ""
+
+msgid "از ووکامرس فعلی سایت"
+msgstr ""
+
+msgid "از فایل بلوپرینت"
+msgstr ""
+
+msgid "داده‌های ووکامرس این سایت"
+msgstr ""
+
+msgid "اطلاعاتی از ووکامرس روی این سایت پیدا نشد. اگر ووکامرس را حذف کرده‌اید ولی جدول‌ها مانده باشند، اینجا نمایش داده می‌شوند؛ در غیر این صورت از تب «فایل بلوپرینت» تنظیمات فروشگاه را منتقل کنید."
+msgstr ""
+
+msgid "ووکامرس روی سایت فعال است. اطلاعات مستقیم از دیتابیس خوانده می‌شود و چیزی در ووکامرس تغییر نمی‌کند."
+msgstr ""
+
+msgid "ووکامرس فعال نیست، اما داده‌های آن در دیتابیس هست و خوانده می‌شود."
+msgstr ""
+
+msgid "دسته‌ها"
+msgstr ""
+
+msgid "آخرین انتقال: %s"
+msgstr ""
+
+msgid "چه چیزهایی منتقل شود؟"
+msgstr ""
+
+msgid "محصولات (ساده، متغیر، دانلودی، تصاویر و موجودی)"
+msgstr ""
+
+msgid "سفارش‌ها (با مشتری، آیتم‌ها و وضعیت)"
+msgstr ""
+
+msgid "تبدیل واحد قیمت"
+msgstr ""
+
+msgid "خودکار (ضریب %s)"
+msgstr ""
+
+msgid "بدون تبدیل"
+msgstr ""
+
+msgid "ریال به تومان (÷۱۰)"
+msgstr ""
+
+msgid "تومان به ریال (×۱۰)"
+msgstr ""
+
+msgid "واحد ووکامرس: %1$s · واحد این فروشگاه: %2$s"
+msgstr ""
+
+msgid "شمارهٔ سفارش‌ها همان شمارهٔ ووکامرس بماند (در صورت آزاد بودن)"
+msgstr ""
+
+msgid "پیش‌نمایش (بدون ذخیره)"
+msgstr ""
+
+msgid "شروع انتقال"
+msgstr ""
+
+msgid "پیش‌نمایش همه چیز را می‌خواند و می‌شمارد ولی چیزی نمی‌نویسد. اجرای دوباره امن است؛ مواردی که قبلاً منتقل شده‌اند رد می‌شوند. تا پایان کار این صفحه را نبندید."
+msgstr ""
+
+msgid "منتقل شد"
+msgstr ""
+
+msgid "ردشده"
+msgstr ""
+
+msgid "انتقال شروع شود؟ مواردی که قبلاً منتقل شده‌اند دوباره ساخته نمی‌شوند."
+msgstr ""
+
+msgid "کار تمام شد."
+msgstr ""
+
+msgid "پیش‌نمایش تمام شد؛ چیزی ذخیره نشد."
+msgstr ""
+
+msgid "خطا"
+msgstr ""
+
+msgid "نکته‌ها و هشدارها"
+msgstr ""
+
+msgid "فایل بلوپرینت ووکامرس"
+msgstr ""
+
+msgid "بلوپرینت ووکامرس فقط «تنظیمات فروشگاه» را حمل می‌کند (واحد پول، مالیات، ارسال، روش‌های پرداخت)؛ محصول، سفارش و مشتری در آن نیست. برای آن‌ها از تب «ووکامرس فعلی سایت» استفاده کنید."
+msgstr ""
+
+msgid "خواندن فایل"
+msgstr ""
+
+msgid "خروجی را از ووکامرس > تنظیمات > پیشرفته > Blueprint بگیرید. فایل ذخیره نمی‌شود؛ فقط خوانده و پس از بازبینی شما اعمال می‌شود."
+msgstr ""
+
+msgid "بازبینی: %s"
+msgstr ""
+
+msgid "در این فایل تنظیمی که معادل ویپی شاپ داشته باشد پیدا نشد."
+msgstr ""
+
+msgid "منطقه"
+msgstr ""
+
+msgid "هزینه"
+msgstr ""
+
+msgid "تنظیم"
+msgstr ""
+
+msgid "الان"
+msgstr ""
+
+msgid "پس از اعمال"
+msgstr ""
+
+msgid "اعمال موارد انتخاب‌شده"
+msgstr ""
+
+msgid "نکته‌ها"
+msgstr ""

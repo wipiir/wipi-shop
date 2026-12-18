@@ -1,0 +1,321 @@
+/* =====================================================================
+   WIPI design system — admin layer (dashboard, orders, settings, wizard…)
+   Same four identities as the storefront. Palette, radii, border width,
+   hard shadow and button shape arrive through --p, --ink, --bd, --r-*, --bw, --sh
+   (WIPIShop_Assets::admin_vars), so Settings > Look and colours drives this too.
+   ===================================================================== */
+
+/* ---------- page frame ---------- */
+@c, @c #wpwrap, @c #wpbody, @c #wpcontent, @c #wpbody-content, @c #wpfooter { background-color:var(--wsd-page,#EDF1EE) }
+@c #wpbody-content { padding-bottom:40px }
+@c #wpbody-content > .notice, @c .wsa-wrap > .notice, @c .wrap > .notice { border-radius:var(--r-md,8px);border:1px solid var(--bd2);border-inline-start-width:4px;box-shadow:none }
+
+/* ---------- theme tokens (shape language) ---------- */
+@c :is(.wsa-wrap,.wsa-box,.wsaz,#wpbody-content .wrap) { --d-sx:-1;--d-edge:var(--bd2);--d-sh:none;--d-sh-h:none;--d-tint:color-mix(in srgb,var(--paper) 55%,var(--surface));--d-pill:999px;
+  --d-btn-sh:none;--d-btn-sh-h:none;--d-btn-sh-a:none;--d-btn-tr-h:none;--d-btn-tr-a:none;--d-btn-img:none;--d-btn-bg-h:var(--p-dk);--d-ring:color-mix(in srgb,var(--p) 26%,transparent);--on-p:#fff }
+@ink :is(.wsa-wrap,.wsa-box,.wsaz,#wpbody-content .wrap) { --d-sh:0 1px 0 color-mix(in srgb,var(--ink) 6%,transparent);--d-pill:3px;--d-btn-sh:inset 0 -3px 0 rgb(0 0 0/.24);--d-btn-sh-h:inset 0 -3px 0 var(--accent);--d-btn-sh-a:inset 0 -1px 0 var(--accent);--d-btn-tr-a:translateY(1px);--d-ring:color-mix(in srgb,var(--accent) 38%,transparent) }
+@block :is(.wsa-wrap,.wsa-box,.wsaz,#wpbody-content .wrap) { --d-edge:var(--ink);--d-sh:calc(var(--d-sx)*var(--sh)) var(--sh) 0 var(--ink);--d-sh-h:calc(var(--d-sx)*var(--sh)*1.5) calc(var(--sh)*1.5) 0 var(--ink);--d-pill:8px;--d-ring:var(--p);
+  --d-btn-sh:calc(var(--d-sx)*var(--sh)*.8) calc(var(--sh)*.8) 0 var(--ink);--d-btn-sh-h:calc(var(--d-sx)*var(--sh)*1.1) calc(var(--sh)*1.1) 0 var(--ink);--d-btn-sh-a:0 0 0 var(--ink);
+  --d-btn-tr-h:translate(calc(var(--d-sx)*-2px),-2px);--d-btn-tr-a:translate(calc(var(--d-sx)*var(--sh)*.8),calc(var(--sh)*.8));--d-btn-bg-h:var(--p) }
+@luxe :is(.wsa-wrap,.wsa-box,.wsaz,#wpbody-content .wrap) { --d-edge:var(--bd);--d-sh:0 1px 0 rgb(255 255 255/.7) inset,0 22px 36px -30px rgb(8 38 29/.4);--d-sh-h:0 1px 0 rgb(255 255 255/.7) inset,0 30px 46px -28px rgb(8 38 29/.5);--d-ring:color-mix(in srgb,var(--accent) 34%,transparent);
+  --d-btn-sh:0 1px 0 rgb(255 255 255/.2) inset,0 12px 20px -14px color-mix(in srgb,var(--p) 80%,#000);--d-btn-sh-h:0 0 0 1px var(--accent),0 16px 26px -14px color-mix(in srgb,var(--p) 80%,#000);--d-btn-sh-a:0 0 0 1px var(--accent);
+  --d-btn-img:linear-gradient(180deg,rgb(255 255 255/.16),rgb(255 255 255/0) 60%);--d-btn-bg-h:var(--p) }
+@pop :is(.wsa-wrap,.wsa-box,.wsaz,#wpbody-content .wrap) { --d-edge:var(--bd2);--d-sh:calc(var(--d-sx)*var(--sh)*.5) var(--sh) 0 color-mix(in srgb,var(--p) 22%,var(--surface));--d-sh-h:calc(var(--d-sx)*var(--sh)*.6) calc(var(--sh)*1.4) 0 color-mix(in srgb,var(--p) 34%,var(--surface));
+  --d-btn-sh:0 4px 0 var(--p-dk);--d-btn-sh-h:0 6px 0 var(--p-dk);--d-btn-sh-a:0 1px 0 var(--p-dk);--d-btn-tr-h:translateY(-2px);--d-btn-tr-a:translateY(3px);--d-btn-bg-h:var(--p) }
+@luxe-dk :is(.wsa-wrap,.wsa-box,.wsaz,#wpbody-content .wrap) { --d-sh:0 1px 0 rgb(255 255 255/.05) inset,0 22px 36px -26px rgb(0 0 0/.7);--d-sh-h:0 1px 0 rgb(255 255 255/.07) inset,0 30px 46px -26px rgb(0 0 0/.8);--d-edge:var(--bd2) }
+@block-dk :is(.wsa-wrap,.wsa-box,.wsaz,#wpbody-content .wrap) { --d-sh:calc(var(--d-sx)*var(--sh)) var(--sh) 0 var(--p);--d-sh-h:calc(var(--d-sx)*var(--sh)*1.5) calc(var(--sh)*1.5) 0 var(--p);--d-btn-sh:calc(var(--d-sx)*var(--sh)*.8) calc(var(--sh)*.8) 0 var(--accent);--d-btn-sh-h:calc(var(--d-sx)*var(--sh)*1.1) calc(var(--sh)*1.1) 0 var(--accent) }
+@pop-dk :is(.wsa-wrap,.wsa-box,.wsaz,#wpbody-content .wrap) { --d-sh:calc(var(--d-sx)*var(--sh)*.5) var(--sh) 0 color-mix(in srgb,var(--p) 40%,var(--paper));--d-sh-h:calc(var(--d-sx)*var(--sh)*.6) calc(var(--sh)*1.4) 0 color-mix(in srgb,var(--p) 55%,var(--paper)) }
+@ink-dk :is(.wsa-wrap,.wsa-box,.wsaz,#wpbody-content .wrap) { --d-sh:0 1px 0 rgb(255 255 255/.04) }
+
+/* ---------- header ---------- */
+@c .wsa-head { margin-bottom:22px }
+@c .wsa-head h1 { font-family:var(--fd);font-weight:var(--hw,800);font-size:24px;line-height:1.4;margin:0;padding:0;color:var(--ink);letter-spacing:0 }
+@c .wsa-logo { background:var(--p);color:var(--on-p);border:var(--bw) solid var(--d-edge);border-radius:var(--r-md);box-shadow:var(--d-sh) }
+@c .wsa-ver { background:var(--d-tint);color:var(--mut);border:1px solid var(--bd);border-radius:var(--d-pill);font-size:12px;font-weight:700;padding:0 10px }
+
+/* ---------- surfaces ---------- */
+@c :is(.wsa-card,.wsa-box,.wsa-snav,.wsa-savebar,.wsa-stat,.wsi-kpi,.wsa-tablewrap,.wsa-empty) { background:var(--surface);border:var(--bw) solid var(--d-edge);border-radius:var(--r-lg);box-shadow:var(--d-sh);color:var(--ink) }
+@c .wsa-card { padding:22px }
+@c .wsa-card > h2, @c .wsa-card h2.wsa-h { font-family:var(--fd);font-weight:var(--hw,800);font-size:17px;line-height:1.5;color:var(--ink);margin:0 0 16px;padding:0 0 12px;border-bottom:1px solid var(--bd);display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;letter-spacing:0 }
+@c .wsa-card > h2 small { font-family:var(--wsa-font,"Vazirmatn",Tahoma,sans-serif);font-weight:400;font-size:12.5px;color:var(--mut) }
+@c .wsa-card .description, @c .wsa-card p.description { color:var(--mut);font-size:12.5px }
+@c .wsa-tablewrap { padding:0;overflow:hidden }
+
+/* ---------- settings navigation ---------- */
+@c .wsa-snav a { color:var(--text2);font-weight:700;border-radius:var(--r-md);transition:background-color .14s,color .14s,border-color .14s,box-shadow .14s;position:relative }
+@c .wsa-snav a:hover { background:var(--p-soft);color:var(--p-dk) }
+@c .wsa-snav a.is-on { background:var(--p);border-color:var(--d-edge);color:var(--on-p) }
+@c .wsa-snav a svg { opacity:.9 }
+@c .wsa-search { background:var(--surface);border:var(--bw) solid var(--bd2);border-radius:var(--btn-r);color:var(--mut);transition:border-color .14s,box-shadow .14s }
+@c .wsa-search:focus-within { border-color:var(--p);box-shadow:0 0 0 4px var(--d-ring) }
+@c .wsa-search input { background:transparent;border:0;box-shadow:none;color:var(--ink) }
+@c .wsa-search input:focus { box-shadow:none;outline:0 }
+
+/* ---------- buttons ---------- */
+@c :is(.wsa-wrap,.wsa-box,.wsaz) :is(.button,.button-secondary,.wsaz-btn) { font-family:inherit;font-weight:700;background:var(--surface);color:var(--ink);border:var(--bw) solid var(--bd2);border-radius:var(--btn-r);min-height:36px;line-height:1.7;padding:3px 16px;
+  box-shadow:none;transition:transform .14s ease,box-shadow .14s ease,background-color .14s,border-color .14s,color .14s }
+@c :is(.wsa-wrap,.wsa-box,.wsaz) :is(.button,.button-secondary,.wsaz-btn):hover { border-color:var(--p);color:var(--p-dk);background:color-mix(in srgb,var(--p) 7%,var(--surface)) }
+@c :is(.wsa-wrap,.wsa-box,.wsaz) :is(.button-primary,.button.button-primary,.wsaz-btn--p) { background:var(--p) var(--d-btn-img);color:var(--on-p)!important;border-color:var(--d-btn-bd,var(--p));box-shadow:var(--d-btn-sh);text-shadow:none }
+@c :is(.wsa-wrap,.wsa-box,.wsaz) :is(.button-primary,.button.button-primary,.wsaz-btn--p):hover, @c :is(.wsa-wrap,.wsa-box,.wsaz) :is(.button-primary,.wsaz-btn--p):focus-visible { background-color:var(--d-btn-bg-h);border-color:var(--d-btn-bd,var(--p-dk));color:var(--on-p)!important;box-shadow:var(--d-btn-sh-h);transform:var(--d-btn-tr-h) }
+@c :is(.wsa-wrap,.wsa-box,.wsaz) :is(.button-primary,.wsaz-btn--p):active { box-shadow:var(--d-btn-sh-a);transform:var(--d-btn-tr-a) }
+@c .wsa-wrap .button-link-delete, @c .wsa-wrap a.delete { color:var(--danger) }
+@c .wsa-wrap :focus-visible { outline:3px solid var(--d-ring);outline-offset:2px }
+
+/* ---------- fields ---------- */
+@c .wsa-wrap :is(input[type=text],input[type=url],input[type=email],input[type=number],input[type=tel],input[type=password],input[type=search],input[type=date],select,textarea) { background:var(--surface);color:var(--ink);border:var(--bw) solid var(--bd2);border-radius:var(--r-md);box-shadow:none;min-height:38px;transition:border-color .14s,box-shadow .14s }
+@c .wsa-wrap :is(input,select,textarea):hover { border-color:var(--mut2) }
+@c .wsa-wrap :is(input[type=text],input[type=url],input[type=email],input[type=number],input[type=tel],input[type=password],select,textarea):focus { outline:0;border-color:var(--p);box-shadow:0 0 0 4px var(--d-ring) }
+@c .wsa-field > label, @c .wsa-row > label, @c .wsa-form label.wsa-l { font-weight:700;color:var(--text2) }
+@c .wsa-colorbox { background:var(--surface);border:var(--bw) solid var(--bd2);border-radius:var(--r-md) }
+@c .wsa-colorbox input[type=color] { border-radius:var(--r-sm);border:0;background:none }
+@c .wsa-colorbox code { background:transparent;color:var(--mut);font-weight:700 }
+@c .wsa-switch input:checked + .wsa-sw, @c .wsa-switch input:checked ~ span, @c .wsa-switch input:checked + span { background:var(--p) }
+@c .wsa-wrap :is(input[type=checkbox],input[type=radio]) { accent-color:var(--p) }
+@c .wsa-wrap input[type=checkbox]:checked::before { color:var(--p) }
+@c .wsa-check, @c .wsa-choice { border-radius:var(--r-md) }
+@c .wsa-chip { background:var(--p-soft);color:var(--p-dk);border:1px solid color-mix(in srgb,var(--p) 30%,transparent);border-radius:var(--d-pill);font-weight:700 }
+@c .wsa-savebar { background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(10px) }
+@c .wsa-dirty { color:var(--warn);font-weight:700 }
+
+/* ---------- statuses ---------- */
+@c .wsa-pill { --c:var(--mut);display:inline-flex;align-items:center;gap:6px;border:1px solid color-mix(in srgb,var(--c) 38%,transparent);background:color-mix(in srgb,var(--c) 12%,var(--surface));color:color-mix(in srgb,var(--c) 72%,var(--ink));border-radius:var(--d-pill);padding:0 10px;font-weight:700 }
+@c .wsa-pill::before { content:"";width:6px;height:6px;border-radius:50%;background:var(--c) }
+@c .wsa-pill--ok { --c:var(--ok) }
+@c .wsa-pill--warn { --c:var(--warn) }
+@c .wsa-pill--bad { --c:var(--danger) }
+@c .wsa-st { --c:var(--mut);background:color-mix(in srgb,var(--c) 12%,var(--surface));color:color-mix(in srgb,var(--c) 72%,var(--ink));border:1px solid color-mix(in srgb,var(--c) 38%,transparent);border-radius:var(--d-pill);font-weight:700 }
+@c .wsa-st--pending, @c .wsa-st--onhold { --c:var(--warn) }
+@c :is(.wsa-st--cancelled,.wsa-st--failed) { --c:var(--danger) }
+@c .wsa-st--refunded { --c:var(--mut) }
+@c .wsa-dotst::before { background:var(--p) }
+
+/* ---------- tables ---------- */
+@c .wsa-table th, @c .wsa-ztable th { background:var(--d-tint);color:var(--mut);font-weight:700;font-size:12.5px;border-bottom:var(--bw) solid var(--d-edge) }
+@c .wsa-table td, @c .wsa-ztable td { border-bottom:1px solid var(--bd);color:var(--ink) }
+@c .wsa-table tbody tr { transition:background-color .12s }
+@c .wsa-table tbody tr:hover { background:color-mix(in srgb,var(--p) 5%,var(--surface)) }
+@c .wsa-table tbody tr:last-child td { border-bottom:0 }
+@c .wsa-table a, @c .wsa-ztable a { color:var(--p-dk);font-weight:700;text-decoration:none }
+@c .wsa-table a:hover { text-decoration:underline;text-underline-offset:3px }
+@c .wsa-tabs a, @c .wsa-tabs button { border-radius:var(--btn-r);font-weight:700;color:var(--mut);transition:color .14s,background-color .14s,border-color .14s }
+@c .wsa-tabs a.is-on, @c .wsa-tabs .is-on, @c .wsa-tabs a[aria-current] { background:var(--p);color:var(--on-p);border-color:var(--d-edge) }
+@c .wsa-pager a, @c .wsa-pager span { background:var(--surface);border:var(--bw) solid var(--d-edge);border-radius:var(--btn-r);font-weight:700 }
+@c .wsa-pager .current { background:var(--p);color:var(--on-p) }
+
+/* ---------- stats and analytics ---------- */
+@c .wsa-stat { border-inline-start:calc(var(--bw)*3) solid var(--acc,var(--p)) }
+@c .wsa-stat small, @c .wsi-kpi small { color:var(--mut);font-weight:700 }
+@c .wsa-stat b, @c .wsa-stat strong, @c .wsi-kpi b { font-family:var(--fd);font-weight:var(--hw,800);color:var(--ink) }
+@c .wsi-kpi__ico { background:color-mix(in srgb,var(--acc,var(--p)) 14%,var(--surface));color:var(--acc,var(--p));border-radius:var(--r-md) }
+@c .wsi-delta.is-up { color:var(--ok) }
+@c .wsi-delta.is-down { color:var(--danger) }
+@c .wsi-range a, @c .wsi-range button { border-radius:var(--btn-r);font-weight:700 }
+@c .wsi-range .is-on { background:var(--p);color:var(--on-p) }
+
+/* ---------- theme picker (Settings > Look and colours) ---------- */
+@c .wsa-themes__grid { display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px;margin-top:6px }
+@c .wsa-theme { all:unset;box-sizing:border-box;display:flex;flex-direction:column;gap:10px;cursor:pointer;padding:12px;border:var(--bw) solid var(--bd);border-radius:var(--r-lg);background:var(--surface);transition:border-color .16s,box-shadow .16s,transform .16s;position:relative }
+@c .wsa-theme:hover { border-color:var(--mut2);transform:translateY(-2px) }
+@c .wsa-theme:focus-visible { outline:3px solid var(--d-ring);outline-offset:2px }
+@c .wsa-theme.is-on { border-color:var(--p);box-shadow:0 0 0 3px var(--d-ring) }
+@c .wsa-theme.is-on::after { content:"✓";position:absolute;top:10px;inset-inline-start:10px;width:22px;height:22px;border-radius:50%;background:var(--p);color:var(--on-p);display:grid;place-items:center;font-size:13px;font-weight:700;z-index:2 }
+@c .wsa-theme__pv { display:block;height:136px;border-radius:calc(var(--r-lg) - 4px);overflow:hidden;background:var(--t-bg);position:relative;padding:12px;box-sizing:border-box;direction:rtl }
+@c .wsa-theme__card { display:block;position:absolute;inset:14px 14px 14px 46%;background:var(--t-sf);border:var(--t-bw) solid var(--t-line);border-radius:var(--t-r);box-shadow:var(--t-sh) }
+@c .wsa-theme__img { display:block;height:46%;margin:6px;border-radius:calc(var(--t-r) - 3px);background:linear-gradient(135deg,var(--t-soft),color-mix(in srgb,var(--t-ac) 40%,var(--t-soft))) }
+@c .wsa-theme__ln { display:block;height:6px;margin:6px 8px 0;border-radius:4px;background:var(--t-tx);opacity:.8;width:62% }
+@c .wsa-theme__ln.is-s { width:40%;opacity:.35;height:5px }
+@c .wsa-theme__btn { display:block;height:16px;margin:8px;border-radius:var(--t-br);background:var(--t-p);border:var(--t-bw) solid var(--t-line);box-shadow:var(--t-bsh) }
+@c .wsa-theme__side { display:block;position:absolute;inset:14px 14px 14px auto;width:36%;border-radius:var(--t-r);background:var(--t-side) }
+@c .wsa-theme__side i { display:block;height:8px;margin:12px 10px 0;border-radius:var(--t-br);background:rgb(255 255 255/.22) }
+@c .wsa-theme__side i:first-child { background:var(--t-ac);width:70% }
+@c .wsa-theme__sw { display:flex;gap:5px;position:absolute;inset-inline-start:10px;bottom:10px }
+@c .wsa-theme__sw i { width:14px;height:14px;border-radius:50%;border:2px solid var(--t-sf) }
+@c .wsa-theme__n { font-family:var(--fd);font-weight:800;font-size:15px;color:var(--ink);line-height:1.4 }
+@c .wsa-theme__m { font-size:12.5px;color:var(--mut);line-height:1.6;margin-top:-6px }
+@c .wsa-themes__note { margin:14px 0 0;color:var(--mut);font-size:12.5px }
+@c .wsa-modes { display:inline-flex;gap:4px;padding:4px;background:var(--d-tint);border:1px solid var(--bd);border-radius:var(--btn-r);margin-top:14px }
+@c .wsa-modes button { all:unset;box-sizing:border-box;cursor:pointer;padding:5px 16px;border-radius:calc(var(--btn-r) - 3px);font-weight:700;color:var(--mut);display:inline-flex;align-items:center;gap:7px;transition:background-color .14s,color .14s }
+@c .wsa-modes button:hover { color:var(--ink) }
+@c .wsa-modes button.is-on { background:var(--surface);color:var(--p-dk);box-shadow:0 1px 3px rgb(0 0 0/.14) }
+@c .wsa-live { margin-top:16px;border:1px dashed var(--bd2);border-radius:var(--r-lg);padding:18px;background:var(--d-tint) }
+@c .wsa-live .wipishop { background:transparent;display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:18px;align-items:start }
+@c .wsa-live .wipishop[data-theme="dark"] { background:var(--ws-bg);border-radius:var(--r-md);padding:14px }
+
+/* =====================================================================
+   SIGNATURES
+   ===================================================================== */
+
+/* مرکب · Ink */
+@ink .wsa-card, @ink .wsa-stat, @ink .wsi-kpi, @ink .wsa-snav { border-inline-start:6px solid var(--p) }
+@ink .wsa-stat { border-inline-start-width:6px }
+@ink .wsa-card > h2 { border-bottom:3px double var(--bd2) }
+@ink .wsa-head h1 { background-image:linear-gradient(transparent 64%,color-mix(in srgb,var(--accent) 50%,transparent) 64% 92%,transparent 92%);background-repeat:no-repeat;padding-inline:2px }
+@ink .wsa-snav a.is-on { background:var(--p-soft);color:var(--p-dk);box-shadow:inset 4px 0 0 var(--p);border-color:transparent }
+@ink .wsa-table th { background:transparent;border-bottom:3px double var(--bd2) }
+@ink .wsa-table td { border-bottom:1px dotted var(--bd2) }
+@ink .wsa-pill, @ink .wsa-st { border-radius:3px }
+@ink .wsa-pill::before { border-radius:1px;transform:rotate(45deg) }
+@ink .wsa-logo { border-radius:50%;background:var(--accent);color:var(--on-accent) }
+@ink #wpcontent { background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .28 0 0 0 0 .2 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E") }
+@ink .wsa-theme.is-on { box-shadow:inset 5px 0 0 var(--p) }
+
+/* بلوک · Block */
+@block .wsa-card > h2 { background:var(--accent);color:var(--on-accent);margin:-22px -22px 18px;padding:12px 22px;border-bottom:var(--bw) solid var(--ink);border-radius:calc(var(--r-lg) - var(--bw)) calc(var(--r-lg) - var(--bw)) 0 0 }
+@block .wsa-card > h2 small { color:color-mix(in srgb,var(--on-accent) 75%,transparent) }
+@block .wsa-snav a.is-on { background:var(--accent);color:var(--on-accent);border:var(--bw) solid var(--ink);box-shadow:calc(var(--d-sx)*3px) 3px 0 var(--p) }
+@block .wsa-table th { background:var(--accent);color:var(--on-accent);border-bottom:var(--bw) solid var(--ink) }
+@block .wsa-pill, @block .wsa-st { background:var(--c);color:#fff;border:2px solid var(--ink);border-radius:6px;box-shadow:calc(var(--d-sx)*2px) 2px 0 var(--ink) }
+@block .wsa-pill::before { background:#fff }
+@block :is(.wsa-pill--warn,.wsa-st--pending,.wsa-st--onhold) { color:#0C0E1A }
+@block :is(.wsa-pill--warn,.wsa-st--pending,.wsa-st--onhold)::before { background:#0C0E1A }
+@block .wsa-logo { background:var(--accent);color:var(--on-accent);box-shadow:calc(var(--d-sx)*3px) 3px 0 var(--ink);transform:rotate(-4deg) }
+@block .wsa-wrap :is(input[type=text],input[type=url],input[type=email],input[type=number],input[type=tel],input[type=password],select,textarea):focus { box-shadow:calc(var(--d-sx)*4px) 4px 0 var(--p) }
+@block .wsa-search:focus-within { box-shadow:calc(var(--d-sx)*4px) 4px 0 var(--p) }
+@block .wsa-theme.is-on { box-shadow:calc(var(--d-sx)*4px) 4px 0 var(--ink);border-color:var(--ink) }
+@block :is(.wsa-wrap,.wsaz) .button:not(.button-primary) { box-shadow:calc(var(--d-sx)*var(--sh)*.8) calc(var(--sh)*.8) 0 var(--ink);border-color:var(--ink) }
+@block :is(.wsa-wrap,.wsaz) .button:not(.button-primary):hover { background:var(--accent);color:var(--on-accent);transform:var(--d-btn-tr-h) }
+@block #wpcontent { background-image:radial-gradient(color-mix(in srgb,var(--ink) 18%,transparent) 1.2px,transparent 1.3px);background-size:20px 20px }
+@block .wsa-modes button.is-on { background:var(--accent);color:var(--on-accent);border:2px solid var(--ink);box-shadow:calc(var(--d-sx)*2px) 2px 0 var(--ink) }
+
+/* شب‌زر · Luxe */
+@luxe :is(.wsa-card,.wsa-stat,.wsi-kpi,.wsa-snav,.wsa-savebar,.wsa-box) { border:1px solid transparent;background:linear-gradient(var(--surface),var(--surface)) padding-box,linear-gradient(150deg,color-mix(in srgb,var(--accent) 62%,var(--bd)),var(--bd) 32%,var(--bd) 68%,color-mix(in srgb,var(--accent) 46%,var(--bd))) border-box }
+@luxe .wsa-stat { border-inline-start:1px solid transparent }
+@luxe .wsa-card > h2::before { content:"";display:inline-block;width:7px;height:7px;background:var(--accent);transform:rotate(45deg);align-self:center;margin-inline-end:2px }
+@luxe .wsa-snav a.is-on { background:var(--p-soft);color:var(--p-dk);box-shadow:inset 3px 0 0 var(--accent);border-color:transparent }
+@luxe .wsa-table th { background:transparent;color:var(--accent);border-bottom:1px solid var(--bd) }
+@luxe .wsa-logo { background:linear-gradient(145deg,color-mix(in srgb,var(--accent) 70%,#fff),var(--accent));color:var(--on-accent);border-radius:50%;border-color:transparent }
+@luxe .wsi-kpi__ico { border-radius:50%;background:transparent;border:1px solid var(--accent);color:var(--accent) }
+@luxe #wpcontent { background-image:radial-gradient(60% 40% at 100% 0%,color-mix(in srgb,var(--accent) 12%,transparent),transparent 70%) }
+@luxe .wsa-theme.is-on { border-color:var(--accent) }
+
+/* پاپ · Pop */
+@pop .wsa-stat, @pop .wsi-kpi { --pc:var(--p) }
+@pop .wsa-stats > :nth-child(4n+2), @pop .wsi-kpis > :nth-child(4n+2) { --pc:var(--accent);--acc:var(--accent) }
+@pop .wsa-stats > :nth-child(4n+3), @pop .wsi-kpis > :nth-child(4n+3) { --pc:var(--ok);--acc:var(--ok) }
+@pop .wsa-stats > :nth-child(4n), @pop .wsi-kpis > :nth-child(4n) { --pc:var(--warn);--acc:var(--warn) }
+@pop :is(.wsa-stat,.wsi-kpi) { box-shadow:calc(var(--d-sx)*var(--sh)*.5) var(--sh) 0 color-mix(in srgb,var(--acc,var(--p)) 30%,var(--surface)) }
+@pop .wsi-kpi__ico { background:var(--acc,var(--p));color:#fff;border-radius:50%;box-shadow:0 3px 0 color-mix(in srgb,var(--acc,var(--p)) 60%,#000) }
+@pop .wsa-card > h2 { border-bottom:2px dashed var(--bd2) }
+@pop .wsa-snav a.is-on { border-radius:999px }
+@pop .wsa-table th { background:var(--p-soft);color:var(--p-dk);border-bottom:0 }
+@pop .wsa-logo { border-radius:50%;background:var(--accent);color:var(--on-accent);box-shadow:0 4px 0 color-mix(in srgb,var(--accent) 55%,#000);border:0 }
+@pop .wsa-tabs { background:var(--p-soft);border-radius:999px;padding:4px;display:inline-flex;gap:4px }
+@pop .wsa-tabs :is(a,button) { border-radius:999px;border:0 }
+@pop #wpcontent { background-image:radial-gradient(circle at 100% 0,color-mix(in srgb,var(--p) 12%,transparent) 0 200px,transparent 201px),radial-gradient(circle at 0 100%,color-mix(in srgb,var(--accent) 14%,transparent) 0 160px,transparent 161px);background-attachment:fixed }
+@pop .wsa-theme.is-on { box-shadow:0 5px 0 color-mix(in srgb,var(--p) 40%,var(--surface)),0 0 0 3px var(--d-ring) }
+
+@c .wsa-theme:has(input:checked) { border-color:var(--p);box-shadow:0 0 0 3px var(--d-ring) }
+@c .wsa-theme:has(input:checked)::after { content:"✓";position:absolute;top:10px;inset-inline-start:10px;width:22px;height:22px;border-radius:50%;background:var(--p);color:var(--on-p);display:grid;place-items:center;font-size:13px;font-weight:700;z-index:2 }
+@c .wsa-theme:has(input:focus-visible) { outline:3px solid var(--d-ring);outline-offset:2px }
+@ink .wsa-theme:has(input:checked) { box-shadow:inset 5px 0 0 var(--p) }
+@block .wsa-theme:has(input:checked) { border-color:var(--ink);box-shadow:calc(var(--d-sx)*4px) 4px 0 var(--ink) }
+@luxe .wsa-theme:has(input:checked) { border-color:var(--accent) }
+@pop .wsa-theme:has(input:checked) { box-shadow:0 5px 0 color-mix(in srgb,var(--p) 40%,var(--surface)),0 0 0 3px var(--d-ring) }
+
+/* ---------- theme-picker miniature palettes ---------- */
+@c .wsa-theme[data-key="ink"] { --t-bw:1px;--t-r:3px;--t-br:3px;--t-sh:none;--t-bsh:inset 0 -3px 0 rgb(0 0 0/.25);--t-side:#1D201C }
+@c .wsa-theme[data-key="ink"] .wsa-theme__card { border-inline-start:5px solid var(--t-p) }
+@c .wsa-theme[data-key="block"] { --t-bw:2px;--t-r:8px;--t-br:6px;--t-sh:4px 4px 0 var(--t-tx);--t-bsh:2px 2px 0 var(--t-tx);--t-side:#0C0E1A }
+@c .wsa-theme[data-key="luxe"] { --t-bw:1px;--t-r:14px;--t-br:99px;--t-sh:0 14px 20px -14px rgb(8 38 29/.5);--t-bsh:none;--t-side:#0A3329 }
+@c .wsa-theme[data-key="pop"] { --t-bw:2px;--t-r:16px;--t-br:99px;--t-sh:3px 5px 0 color-mix(in srgb,var(--t-p) 26%,var(--t-sf));--t-bsh:0 3px 0 color-mix(in srgb,var(--t-p) 60%,#000);--t-side:#3A1D9F }
+@c .wsa-theme[data-key="block"] .wsa-theme__card, @c .wsa-theme[data-key="block"] .wsa-theme__btn { --t-line:var(--t-tx) }
+@c .wsa-theme[data-key="ink"] .wsa-theme__card { --t-line:color-mix(in srgb,var(--t-tx) 22%,transparent) }
+
+/* =====================================================================
+   DARK MODE (body.wsd-mode-dark | body.wsd-mode-auto + dark device)
+   ===================================================================== */
+@c-dk .wsa-wrap, @c-dk .wsaz { color-scheme:dark }
+@c-dk .wsa-wrap :is(input[type=checkbox],input[type=radio]) { background:var(--surface) }
+@c-dk .wsa-wrap ::placeholder { color:var(--mut2) }
+@c-dk .wsa-logo { color:var(--on-p) }
+@c-dk .wsa-savebar { background:color-mix(in srgb,var(--surface) 90%,transparent) }
+@c-dk .wsa-table tbody tr:hover { background:color-mix(in srgb,var(--p) 9%,var(--surface)) }
+@c-dk .wsa-modes button.is-on { box-shadow:0 1px 3px rgb(0 0 0/.5) }
+@block-dk .wsa-card > h2 { color:#0C0E1A }
+@block-dk .wsa-snav a.is-on, @block-dk .wsa-table th { color:#0C0E1A }
+@luxe-dk .wsa-card > h2::before { background:var(--accent) }
+
+@media (max-width:782px){
+  @c .wsa-card { padding:16px }
+  @block .wsa-card > h2 { margin:-16px -16px 14px;padding:10px 16px }
+  @c .wsa-themes__grid { grid-template-columns:repeat(2,minmax(0,1fr));gap:10px }
+  @c .wsa-live .wipishop { grid-template-columns:1fr }
+}
+@media (prefers-reduced-motion:reduce){ @c .wsa-wrap * { transition-duration:.01ms!important;animation-duration:.01ms!important } }
+
+/* ---------- 99. fixes (1.1.1) ---------- */
+/* .small-text inputs were 65px wide with 14px side padding -> values like 10000 were clipped */
+@c input.small-text { width:130px;max-width:100%;box-sizing:border-box }
+/* settings search: the generic input border re-appeared inside the bordered wrapper (double box) */
+@c .wsa-search input[type=search] { border:0!important;box-shadow:none!important;background:transparent!important;outline:0!important;min-height:38px;width:100% }
+
+/* ---- layout and legibility ---- */
+
+/* cards: one padding value, header always runs edge to edge */
+@c .wsa-card { --pad:22px;padding:var(--pad) }
+@c .wsa-card > h2:first-child { align-items:center;margin:calc(-1 * var(--pad)) calc(-1 * var(--pad)) 18px;padding:13px var(--pad);background:transparent }
+@c .wsa-card.wsa-form, @c .wsaz .wsa-card { padding:0 }
+@c .wsa-card.wsa-form > h2:first-child, @c .wsaz .wsa-card > h2:first-child { margin:0;padding:13px 20px }
+@block .wsa-card > h2:first-child { background:var(--accent) }
+
+/* tables and empty states inside a card are flat, not a card within a card */
+@c .wsa-card .wsa-tablewrap, @c .wsa-card .wsa-empty { border:0;border-radius:0;box-shadow:none;background:transparent }
+@c .wsa-card > h2:first-child + .wsa-tablewrap { margin:-18px calc(-1 * var(--pad)) 0 }
+@c .wsa-card > h2:first-child + .wsa-tablewrap:last-child { margin-bottom:calc(-1 * var(--pad)) }
+@c .wsa-card > h2:first-child + .wsa-toolbar { margin:-18px calc(-1 * var(--pad)) 0 }
+
+/* page header: title, version, then notices on their own line */
+@c .wsa-wrap > .wp-header-end { display:block;visibility:hidden;margin:0;border:0;height:0 }
+@c .wrap > h1.wp-heading-inline { margin-inline-end:14px!important;vertical-align:middle }
+@c .wrap > .page-title-action { top:0;vertical-align:middle }
+
+/* buttons that carry an icon keep it beside the label */
+@c :is(.wsa-wrap,.wsaz) .button:has(svg) { display:inline-flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap }
+@c .wsi-bar > .button { flex:none }
+
+/* settings rows: keep label and control close on wide screens */
+@c .wsa-form .wsa-field { grid-template-columns:minmax(200px,300px) minmax(0,620px) }
+@c .wsa-field > div:has(> .wsa-img-url) { display:flex;align-items:center;gap:8px;flex-wrap:wrap }
+@c .wsa-field > div > .wsa-img-url { flex:1 1 220px;width:auto;margin:0 }
+@c .wsa-field .wsa-pick { flex:none }
+@media (max-width:900px) {
+  @c .wsa-form .wsa-field, @c .wsaz .wsa-field { grid-template-columns:minmax(0,1fr) }
+}
+
+/* WordPress list tables, filters and boxes follow the theme colours (light and dark) */
+@c .wrap :is(.widefat,.wp-list-table) :is(td,th,p,strong,span.post-state,.ws-price), @c .wrap :is(.widefat,.wp-list-table) { color:var(--ink) }
+@c .wrap .wp-list-table :is(thead,tfoot) :is(td,th) { background:var(--d-tint);border-block-color:var(--bd);vertical-align:middle }
+@c .wrap .wp-list-table :is(thead,tfoot) th a, @c .wrap .wp-list-table :is(thead,tfoot) th a span { color:var(--ink) }
+@c .wrap .wp-list-table .check-column { vertical-align:middle }
+@c .wrap .wp-list-table .check-column input { margin-block:0 }
+@c .wrap :is(.subsubsub,.subsubsub .count,.tablenav .displaying-num,.row-actions,.description) { color:var(--mut) }
+@c .wrap .row-actions .trash a, @c .wrap .row-actions .delete a { color:color-mix(in srgb,var(--danger) 70%,var(--ink)) }
+@c .wrap :is(.card,.postbox) { background:var(--surface);color:var(--ink);border-color:var(--bd) }
+@c .wrap :is(.card,.postbox) :is(h2,h3,h4,p,strong,label,th,td), @c .wsa-box :is(h4,label) { color:var(--ink) }
+@c .wrap .card { border-radius:var(--r-lg);max-width:100% }
+@c .wrap .notice, @c .wrap .notice p { background-color:var(--surface);color:var(--ink) }
+@c .wrap .notice p { background:transparent }
+@c #screen-meta-links .show-settings { background:#fff;color:#3c434a;border:1px solid #c3c4c7;border-top:0;border-radius:0 0 8px 8px }
+
+/* the storefront preview keeps its own colours inside the admin */
+@c .wsa-live .wipishop { background:var(--ws-bg);color:var(--ws-text);border-radius:var(--r-md);padding:14px }
+@c .wsa-live .wipishop :is(h3,h4,label,b) { color:inherit }
+
+/* small screens: settings sections become one swipeable row instead of a screen-long list */
+@media (max-width:900px) {
+  @c .wsa-layout { grid-template-columns:minmax(0,1fr) }
+  @c .wsa-snav { flex-wrap:nowrap;overflow-x:auto }
+  @c .wsa-snav a { flex:0 0 auto;white-space:nowrap }
+}
+
+/* setup wizard: theme cards use the whole row and stay compact */
+@c .wsaz .wsa-field:has(.wsa-themes__grid) { grid-template-columns:minmax(0,1fr) }
+@c .wsaz .wsa-themes__grid { grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px }
+
+/* compact products list */
+body.edit-php.post-type-wipishop_product .wp-list-table :is(thead,tfoot) :is(th,td){padding-top:8px!important;padding-bottom:8px!important}
+body.edit-php.post-type-wipishop_product .wp-list-table tbody :is(th,td){padding-top:6px!important;padding-bottom:6px!important;vertical-align:middle!important;line-height:1.5}
+body.edit-php.post-type-wipishop_product .wp-list-table .row-actions{padding:0}
+body.edit-php.post-type-wipishop_product :is(.tablenav,.search-box) :is(.button,select,input[type=search]),
+body.edit-php.post-type-wipishop_product .page-title-action{min-height:30px!important;height:30px!important;line-height:28px!important;padding-top:0!important;padding-bottom:0!important;font-size:12px!important}
+body.edit-php.post-type-wipishop_product .tablenav{height:auto;margin:6px 0}
